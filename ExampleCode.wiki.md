@@ -49,7 +49,7 @@ These two example programs demonstrate how to write more complete LSL clients in
   * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/ReceiveData/ReceiveData.cpp)
 
 These two programs transmit their data at the granularity of chunks instead of samples. This is mostly a convenience matter, since inlets and outlets can be configured to automatically batch samples into chunks for transmission. Note that for LSL the data is always a linear sequence of samples and data that is pushed as samples can be pulled out as chunks or vice versa. They also show how structs can be used to represent the sample data, instead of numeric arrays (which is mostly a syntactic difference):
-  * [Sending a multi-channel time series at chunk granularity.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/SendDataInChunks/SendDataInChunks.cpp)
+  * [Sending a multi-channel time series at chunk granularity.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/SendDataInChunks/SendDataInChunks.cpp)
   * [Receiving a multi-channel time series at chunk granularity.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/ReceiveDataInChunks/ReceiveDataInChunks.cpp)
 
 These two example programs illustrate a more special-purpose use case, namely sending arbitrary string-formatted data at irregular sampling rate. Such streams are used by programs that produce event markers, for example. These are 1:1 equivalents of the corresponding C programs:
