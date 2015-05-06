@@ -18,130 +18,130 @@ It is recommended that you clone the repository to get the respective code (or c
   * Python: [pylsl module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/pylsl.py)
   * Java: [JavaDocs](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/javadoc/index.html)
   * C#: [LSL module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/LSL.cs)
-  * MATLAB: [class files](https://code.google.com/p/labstreaminglayer/source/browse/#hg%2FLSL%2Fliblsl-Matlab).
-  * Other languages (R, Octave, Ruby, Lua, Perl, Go): [SWIG interfaces](https://code.google.com/p/labstreaminglayer/source/browse/#hg%2FLSL%2Fliblsl-Generic) (the C or C++ header file is the API reference).
+  * MATLAB: [class files](https://github.com/sccn/labstreaminglayer/tree/master/LSL/liblsl-Matlab).
+  * Other languages (R, Octave, Ruby, Lua, Perl, Go): [SWIG interfaces](https://github.com/sccn/labstreaminglayer/tree/master/LSL/liblsl-Generic) (the C or C++ header file is the API reference).
 
 The API documentation covers all classes, functions and types and should hopefully leave no questions unanswered. Note that a typical application will only need a small subset of the API (as used in the example programs).
 
 # C Example Programs: Basic to Advanced
 
 These two example programs illustrate the bread-and-butter use of LSL as it is executing in almost any device module that comes with the distribution:
-  * [Sending a multi-channel time series into LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C/SendDataC/SendDataC.c)
-  * [Receiving a multi-channel time series from LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C/ReceiveDataC/ReceiveDataC.c)
+  * [Sending a multi-channel time series into LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C/SendDataC/SendDataC.c)
+  * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C/ReceiveDataC/ReceiveDataC.c)
 
 
 These two example programs illustrate a more special-purpose use case, namely sending arbitrary string-formatted data at irregular sampling rate. Such streams are used by programs that produce event markers, for example:
-  * [Sending a stream of strings with irregular timing.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C/SendStringMarkersC/SendStringMarkersC.c)
-  * [Receiving a stream of strings with irregular timing.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C/ReceiveStringMarkersC/ReceiveStringMarkersC.c)
+  * [Sending a stream of strings with irregular timing.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C/SendStringMarkersC/SendStringMarkersC.c)
+  * [Receiving a stream of strings with irregular timing.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C/ReceiveStringMarkersC/ReceiveStringMarkersC.c)
 
 The last example shows how to attach properly formatted meta-data to a stream, and how to read it out again at the receiving end. While meta-data is strictly optional, it is very useful to make streams self-describing. LSL has adopted the convention to name meta-data fields according to the XDF file format specification whenever the content type matches (for example EEG, Gaze, MoCap, VideoRaw, etc); the spec is [here](http://code.google.com/p/xdf/wiki/MetaData). Note that some older example programs (SendData/ReceiveData) predate this convention and name the channels inconsistently.
-  * [Handling stream meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C/HandleMetaDataC/HandleMetaDataC.c)
+  * [Handling stream meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C/HandleMetaDataC/HandleMetaDataC.c)
 
 # C++ Example Programs: Basic to Advanced
 
 These two example programs illustrate the shortest amount of code that is necessary to get a C++ program linked to LSL:
-  * [Minimal data sending example.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/SendDataSimple/SendDataSimple.cpp)
-  * [Minimal data receiving example.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/ReceiveDataSimple/ReceiveDataSimple.cpp)
+  * [Minimal data sending example.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/SendDataSimple/SendDataSimple.cpp)
+  * [Minimal data receiving example.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/ReceiveDataSimple/ReceiveDataSimple.cpp)
 
 
 These two example programs demonstrate how to write more complete LSL clients in C++ (they are 1:1 equivalents of the corresponding C programs):
-  * [Sending a multi-channel time series into LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/SendData/SendData.cpp)
-  * [Receiving a multi-channel time series from LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/ReceiveData/ReceiveData.cpp)
+  * [Sending a multi-channel time series into LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/SendData/SendData.cpp)
+  * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/ReceiveData/ReceiveData.cpp)
 
 These two programs transmit their data at the granularity of chunks instead of samples. This is mostly a convenience matter, since inlets and outlets can be configured to automatically batch samples into chunks for transmission. Note that for LSL the data is always a linear sequence of samples and data that is pushed as samples can be pulled out as chunks or vice versa. They also show how structs can be used to represent the sample data, instead of numeric arrays (which is mostly a syntactic difference):
   * [Sending a multi-channel time series at chunk granularity.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/SendDataInChunks/SendDataInChunks.cpp)
-  * [Receiving a multi-channel time series at chunk granularity.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/ReceiveDataInChunks/ReceiveDataInChunks.cpp)
+  * [Receiving a multi-channel time series at chunk granularity.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/ReceiveDataInChunks/ReceiveDataInChunks.cpp)
 
 These two example programs illustrate a more special-purpose use case, namely sending arbitrary string-formatted data at irregular sampling rate. Such streams are used by programs that produce event markers, for example. These are 1:1 equivalents of the corresponding C programs:
-  * [Sending a stream of strings with irregular timing.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/SendStringMarkers/SendStringMarkers.cpp)
-  * [Receiving a stream of strings with irregular timing.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/ReceiveStringMarkers/ReceiveStringMarkers.cpp)
+  * [Sending a stream of strings with irregular timing.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/SendStringMarkers/SendStringMarkers.cpp)
+  * [Receiving a stream of strings with irregular timing.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/ReceiveStringMarkers/ReceiveStringMarkers.cpp)
 
 The last example shows how to attach properly formatted meta-data to a stream, and how to read it out again at the receiving end. While meta-data is strictly optional, it is very useful to make streams self-describing. LSL has adopted the convention to name meta-data fields according to the XDF file format specification whenever the content type matches (for example EEG, Gaze, MoCap, VideoRaw, etc); the spec is [here](http://code.google.com/p/xdf/wiki/MetaData). Note that some older example programs (SendData/ReceiveData) predate this convention and name the channels inconsistently.
-  * [Handling stream meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/HandleMetaData/HandleMetaData.cpp)
+  * [Handling stream meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/HandleMetaData/HandleMetaData.cpp)
 
 
 # C/C++ Special-Purpose Example Programs
 These programs illustrate some special use cases of LSL that are also relevant for C programmers. See the lsl\_c.h header for the corresponding C APIs (they are very similar to the C++ code shown here).
 
 This example illustrates in more detail how streams can be resolved on the network:
-  * [Resolving all streams on the lab network, one-shot and continuous.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/GetAllStreams/GetAllStreams.cpp)
+  * [Resolving all streams on the lab network, one-shot and continuous.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/GetAllStreams/GetAllStreams.cpp)
 
 This example shows how to query the full XML meta-data of a stream (which may be several megabytes large):
-  * [Retrieving the XML meta-data of a stream.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/GetFullinfo/GetFullinfo.cpp)
+  * [Retrieving the XML meta-data of a stream.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/GetFullinfo/GetFullinfo.cpp)
 
 This example shows how to obtain time-correction values for a given stream. These time-correction values are offsets (in seconds) that are used to remap any stream's timestamps into the own local clock domain (just by adding the offset to the timestamp):
-  * [Querying the time-correction information for a stream.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/examples/C%2B%2B/GetTimeCorrection/GetTimeCorrection.cpp)
+  * [Querying the time-correction information for a stream.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/examples/C%2B%2B/GetTimeCorrection/GetTimeCorrection.cpp)
 
 # Python Example Programs: Basic to Advanced
 These examples show how to transmit a numeric multi-channel time series through LSL:
-  * [Sending a multi-channel time series into LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/SendData.py)
-  * [Receiving a multi-channel time series from LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/ReceiveData.py)
+  * [Sending a multi-channel time series into LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/SendData.py)
+  * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/ReceiveData.py)
 
 The following examples show how to send and receive data in chunks, which can be more convenient. The data sender also demonstrates how to attach meta-data to the stream.
-  * [Sending a multi-channel time series in chunks.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/SendDataAdvanced.py)
-  * [Receiving a multi-channel time series in chunks.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/ReceiveDataInChunks.py)
+  * [Sending a multi-channel time series in chunks.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/SendDataAdvanced.py)
+  * [Receiving a multi-channel time series in chunks.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/ReceiveDataInChunks.py)
 
 These examples show a special-purpose use case that is mostly relevant for stimulus-presentation programs or other applications that want to emit 'event' markers or other application state. The stream here is single-channel and has irregular sampling rate, but the value per channel is a string:
-  * [Sending string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/SendStringMarkers.py)
-  * [Receiving string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/ReceiveStringMarkers.py)
+  * [Sending string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/SendStringMarkers.py)
+  * [Receiving string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/ReceiveStringMarkers.py)
 
 The last example shows how to attach properly formatted meta-data to a stream, and how to read it out again at the receiving end. While meta-data is strictly optional, it is very useful to make streams self-describing. LSL has adopted the convention to name meta-data fields according to the XDF file format specification whenever the content type matches (for example EEG, Gaze, MoCap, VideoRaw, etc); the spec is [here](http://code.google.com/p/xdf/wiki/MetaData). Note that some older example programs (SendData/ReceiveData) predate this convention and name the channels inconsistently.
-  * [Handling stream meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/examples/HandleMetadata.py)
+  * [Handling stream meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/examples/HandleMetadata.py)
 
 # MATLAB Example Programs: Basic to Advanced
 These examples show how to transmit a numeric multi-channel time series through LSL:
-  * [Sending a multi-channel time series into LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/SendData.m)
-  * [Receiving a multi-channel time series from LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/ReceiveData.m)
+  * [Sending a multi-channel time series into LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/SendData.m)
+  * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/ReceiveData.m)
 
 These examples do the same as before, but now transmit the data at the granularity of chunks. For the purposes of network transmission the same effect can be achieved by creating the inlet or outlet with an extra argument to indicate that multiple samples should be batched into a chunk for transmission. However, since MATLAB's interpreter is relatively slow, the library calls should be made in a vectorized manner, i.e. at chunk granularity, whenever possible (at least for high-rate streams). Note that for LSL the data is always a linear sequence of samples and data that is pushed as samples can be pulled out as chunks or vice versa:
-  * [Sending data at chunk granularity.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/SendDataInChunks.m)
-  * [Receiving data at chunk granularity.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/ReceiveDataInChunks.m)
+  * [Sending data at chunk granularity.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/SendDataInChunks.m)
+  * [Receiving data at chunk granularity.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/ReceiveDataInChunks.m)
 
 These examples show a special-purpose use case that is mostly relevant for stimulus-presentation programs or other applications that want to emit 'event' markers or other application state. The stream here is single-channel and has irregular sampling rate, but the value per channel is a string:
-  * [Sending string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/SendStringMarkers.m)
-  * [Receiving string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/ReceiveStringMarkers.m)
+  * [Sending string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/SendStringMarkers.m)
+  * [Receiving string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/ReceiveStringMarkers.m)
 
 The last example shows how to attach properly formatted meta-data to a stream, and how to read it out again at the receiving end. While meta-data is strictly optional, it is very useful to make streams self-describing. LSL has adopted the convention to name meta-data fields according to the XDF file format specification whenever the content type matches (for example EEG, Gaze, MoCap, VideoRaw, etc); the spec is [here](http://code.google.com/p/xdf/wiki/MetaData). Note that some older example programs (SendData/ReceiveData) predate this convention and name the channels inconsistently.
-  * [Handling stream meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Matlab/examples/HandleMetaData.m)
+  * [Handling stream meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Matlab/examples/HandleMetaData.m)
 
 # Java Example Programs: Basic to Advanced
 These examples show how to transmit a numeric multi-channel time series through LSL:
-  * [Sending a multi-channel time series into LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/SendData.java)
-  * [Receiving a multi-channel time series from LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/ReceiveData.java)
+  * [Sending a multi-channel time series into LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/SendData.java)
+  * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/ReceiveData.java)
 
 The following examples show how to transmit data in form of chunks instead of samples, which can be more convenient.
-  * [Sending a multi-channel time series in chunks.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/SendDataInChunks.java)
-  * [Receiving a multi-channel time series in chunks.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/ReceiveDataInChunks.java)
+  * [Sending a multi-channel time series in chunks.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/SendDataInChunks.java)
+  * [Receiving a multi-channel time series in chunks.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/ReceiveDataInChunks.java)
 
 These examples show a special-purpose use case that is mostly relevant for stimulus-presentation programs or other applications that want to emit 'event' markers or other application state. The stream here is single-channel and has irregular sampling rate, but the value per channel is a string:
-  * [Sending string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/SendStringMarkers.java)
-  * [Receiving string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/ReceiveStringMarkers.java)
+  * [Sending string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/SendStringMarkers.java)
+  * [Receiving string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/ReceiveStringMarkers.java)
 
 The last example shows how to attach properly formatted meta-data to a stream, and how to read it out again at the receiving end. While meta-data is strictly optional, it is very useful to make streams self-describing. LSL has adopted the convention to name meta-data fields according to the XDF file format specification whenever the content type matches (for example EEG, Gaze, MoCap, VideoRaw, etc); the spec is [here](http://code.google.com/p/xdf/wiki/MetaData). Note that some older example programs (SendData/ReceiveData) predate this convention and name the channels inconsistently.
-  * [Handling stream meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Java/examples/HandleMetaData.java)
+  * [Handling stream meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/examples/HandleMetaData.java)
 
 # C# Example Programs: Basic to Advanced
 These examples show how to transmit a numeric multi-channel time series through LSL:
-  * [Sending a multi-channel time series into LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/SendData.cs)
-  * [Receiving a multi-channel time series from LSL.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/ReceiveData.cs)
+  * [Sending a multi-channel time series into LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/SendData.cs)
+  * [Receiving a multi-channel time series from LSL.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/ReceiveData.cs)
 
 The following examples show how to transmit data in form of chunks instead of samples, which can be more convenient.
-  * [Sending a multi-channel time series in chunks.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/SendDataInChunks.cs)
-  * [Receiving a multi-channel time series in chunks.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/ReceiveDataInChunks.cs)
+  * [Sending a multi-channel time series in chunks.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/SendDataInChunks.cs)
+  * [Receiving a multi-channel time series in chunks.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/ReceiveDataInChunks.cs)
 
 These examples show a special-purpose use case that is mostly relevant for stimulus-presentation programs or other applications that want to emit 'event' markers or other application state. The stream here is single-channel and has irregular sampling rate, but the value per channel is a string:
-  * [Sending string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/SendStringMarkers.cs)
-  * [Receiving string-formatted irregular streams.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/ReceiveStringMarkers.cs)
+  * [Sending string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/SendStringMarkers.cs)
+  * [Receiving string-formatted irregular streams.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/ReceiveStringMarkers.cs)
 
 The last example shows how to attach properly formatted meta-data to a stream, and how to read it out again at the receiving end. While meta-data is strictly optional, it is very useful to make streams self-describing. LSL has adopted the convention to name meta-data fields according to the XDF file format specification whenever the content type matches (for example EEG, Gaze, MoCap, VideoRaw, etc); the spec is [here](http://code.google.com/p/xdf/wiki/MetaData). Note that some older example programs (SendData/ReceiveData) predate this convention and name the channels inconsistently.
-  * [Handling stream meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/examples/HandleMetaData.cs)
+  * [Handling stream meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/examples/HandleMetaData.cs)
 
 # Real-World Example Programs
 These sample codes are from actual 'production' software that is used to do data transmission:
-  * [Kinect: multi-channel signal with body joint positions and meta-data.](http://code.google.com/p/labstreaminglayer/source/browse/Apps/KinectMocap/KinectMocap/KinectMocap.cpp)
-  * [Keyboard: irregular marker stream based on keyboard inputs.](http://code.google.com/p/labstreaminglayer/source/browse/Apps/Keyboard/mainwindow.cpp)
-  * [B-Alert: reading from an EEG device in a separate thread.](http://code.google.com/p/labstreaminglayer/source/browse/Apps/BAlert/mainwindow.cpp)
-  * [EyeLink: reading from an eye tracker in Python.](http://code.google.com/p/labstreaminglayer/source/browse/Apps/EyeLink/eyelink.py)
+  * [Kinect: multi-channel signal with body joint positions and meta-data.](https://github.com/sccn/labstreaminglayer/blob/master/Apps/KinectMocap/KinectMocap/KinectMocap.cpp)
+  * [Keyboard: irregular marker stream based on keyboard inputs.](https://github.com/sccn/labstreaminglayer/blob/master/Apps/Keyboard/mainwindow.cpp)
+  * [B-Alert: reading from an EEG device in a separate thread.](https://github.com/sccn/labstreaminglayer/blob/master/Apps/BAlert/mainwindow.cpp)
+  * [EyeLink: reading from an eye tracker in Python.](https://github.com/sccn/labstreaminglayer/blob/master/Apps/EyeLink/eyelink.py)
 
 Also, all applications in the Apps directory are open-source and can serve as examples, and most of them are very similar in how they pass on data to LSL.
 
