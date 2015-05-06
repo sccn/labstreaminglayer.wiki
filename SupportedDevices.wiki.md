@@ -32,31 +32,31 @@ The following systems are also supported by a separate program, the [OpenViBE ac
 
 # Supported Eye Tracking Hardware
 Several eye tracking systems are currently supported by LSL and included in the distribution (untested systems marked with a (u)):
-  * [SMI iViewX](IViewX.md)
-  * [SMI Eye Tracking Glasses](IViewNG.md)
-  * [Tobii Eye trackers](Tobii.md) (u)
+  * [SMI iViewX](IViewX.wiki)
+  * [SMI Eye Tracking Glasses](IViewNG.wiki)
+  * [Tobii Eye trackers](Tobii.wiki) (u)
   * SR Research Eyelink (very basic)
   * Custom 2-camera eye trackers (with some hacking)
 
 # Supported Human Interface Hardware
 A wide range of Windows-compatible input hardware is supported by LSL and included with the distribution:
-  * [Computer mice, trackballs, presenters, etc.](Mouse.md)
-  * [Computer keyboards](Keyboard.md)
-  * [DirectX-compatible joysticks, wheels, gamepads and other controllers](GameController.md)
-  * [Nintendo Wiimote and official expansions](Wiimote.md)
+  * [Computer mice, trackballs, presenters, etc.](Mouse.wiki)
+  * [Computer keyboards](Keyboard.wiki)
+  * [DirectX-compatible joysticks, wheels, gamepads and other controllers](GameController.wiki)
+  * [Nintendo Wiimote and official expansions](Wiimote.wiki)
 
 # Supported Motion Capture Hardware
 Several motion-capture systems are currently supported by LSL and included in the distribution. These are:
-  * [PhaseSpace](PhaseSpace.md)
-  * [NaturalPoint OptiTrack](OptiTrack.md) (some versions)
-  * [Microsoft Kinect](KinectMocap.md)
-  * [AMTI force plates with serial I/O](AMTIForcePlate.md)
+  * [PhaseSpace](PhaseSpace.wiki)
+  * [NaturalPoint OptiTrack](OptiTrack.wiki) (some versions)
+  * [Microsoft Kinect](KinectMocap.wiki)
+  * [AMTI force plates with serial I/O](AMTIForcePlate.wiki)
 
 # Supported Multimedia Hardware
 Support for standard Windows-compatible multimedia hardware is included:
-  * [PC-compatible sound cards](AudioCaptureWin.md)
+  * [PC-compatible sound cards](AudioCaptureWin.wiki)
   * DirectShow-compatible video hardware
 
 # Miscellaneous Hardware
 The following miscellaneous hardware is supported:
-  * [Generic serial port](SerialPort.md)
+  * [Generic serial port](SerialPort.wiki)
