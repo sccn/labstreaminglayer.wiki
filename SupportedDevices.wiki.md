@@ -4,20 +4,20 @@ The lab streaming layer was originally developed to facilitate human-subject exp
 
 # Supported EEG Hardware
 The majority of EEG systems on the market are currently compatible with LSL. The following systems are supported by programs included in the LSL distribution (untested systems marked with a (u)):
-  * [ABM B-Alert X4/X10/X24 wireless](https://github.com/sccn/labstreaminglayer/wiki/BAlert.wiki) (u)
-  * [BioSemi Active II Mk1 and Mk2](https://github.com/sccn/labstreaminglayer/wiki/Biosemi.wiki)
-  * [Brain Products ActiChamp series](https://github.com/sccn/labstreaminglayer/wiki/ActiChamp.wiki)
+  * [ABM B-Alert X4/X10/X24 wireless](BAlert.wiki) (u)
+  * [BioSemi Active II Mk1 and Mk2](Biosemi.wiki)
+  * [Brain Products ActiChamp series](ActiChamp.wiki)
   * [Brain Products BrainAmp series](BrainAmpSeries.wiki)
-  * [BrainVision RDA client](BrainVisionRDA.md)
-  * [Cognionics dry/wireless](Cogionics.md)
-  * [Enobio dry/wireless](Enobio.md) (u)
-  * [g.Tec g.USBamp](GUSBAmp.md)
+  * [BrainVision RDA client](BrainVisionRDA.wiki)
+  * [Cognionics dry/wireless](Cogionics.wiki)
+  * [Enobio dry/wireless](Enobio.wiki) (u)
+  * [g.Tec g.USBamp](GUSBAmp.wiki)
   * g.Tec g.HIamp (u)
-  * [MINDO dry/wireless](MINDO.md)
-  * [Neuroscan Synamp II and Synamp Wireless](Neuroscan.md) (u)
-  * [EGI AmpServer](EGIAmpServer.md)
+  * [MINDO dry/wireless](MINDO.wiki)
+  * [Neuroscan Synamp II and Synamp Wireless](Neuroscan.wiki) (u)
+  * [EGI AmpServer](EGIAmpServer.wiki)
 
-The following systems are also supported by a separate program, the [OpenViBE acquisition server](OVAS.md) (unstable systems marked with a (u)):
+The following systems are also supported by a separate program, the [OpenViBE acquisition server](OVAS.wiki) (unstable systems marked with a (u)):
   * Brain Products QuickAmp, V-Amp, and BrainAmp series
   * g.USBamp
   * Emotiv EPOC
