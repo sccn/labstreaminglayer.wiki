@@ -13,11 +13,11 @@ Note: if you have trouble establishing communication between these programs acro
 # API Documentation
 
 It is recommended that you clone the repository to get the respective code (or check the [SDK mirror](ftp://sccn.ucsd.edu/pub/software/LSL/SDK/) at SCCN). The documentation is at the following locations:
-  * C: [C header file](https://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/include/lsl_c.h)
-  * C++: [C++ header file](https://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl/include/lsl_cpp.h)
-  * Python: [pylsl module](https://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/pylsl.py)
-  * Java: [JavaDocs](https://labstreaminglayer.googlecode.com/hg/LSL/liblsl-Java/javadoc/index.html)
-  * C#: [LSL module](https://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Csharp/LSL.cs)
+  * C: [C header file](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/include/lsl_c.h)
+  * C++: [C++ header file](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/include/lsl_cpp.h)
+  * Python: [pylsl module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/pylsl.py)
+  * Java: [JavaDocs](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/javadoc/index.html)
+  * C#: [LSL module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/LSL.cs)
   * MATLAB: [class files](https://code.google.com/p/labstreaminglayer/source/browse/#hg%2FLSL%2Fliblsl-Matlab).
   * Other languages (R, Octave, Ruby, Lua, Perl, Go): [SWIG interfaces](https://code.google.com/p/labstreaminglayer/source/browse/#hg%2FLSL%2Fliblsl-Generic) (the C or C++ header file is the API reference).
 
