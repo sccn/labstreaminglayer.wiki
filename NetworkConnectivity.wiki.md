@@ -17,6 +17,8 @@ Click on the public network and switch it to either work or home network. Note t
 
 If you can now see streams across computers, you have found the root cause. You might be able to re-enable your private-facing firewall and instead add a rule to your firewall that allows your client programs through the network (this can be done post-hoc in the firewall settings under "Allow a program or feature through WIndows Firewall"). Most personal firewalls also allow you to set up per-program rules.
 
+Another possible (although rare) reason is when you have multiple (perhaps virtual) network adapters, and the primary network adapter is not the one that can communicate with other machines. This can happen if you have a virtual machine monitor (e.g., VirtualBox) installed and configured in an unfortunate way. If this could be the case, you can test whether this is the reason by temporarily disabling the offending network adapter and rerunning the LSL check.
+
 If you still have connection problems your router might be configured to disable or block certain features or ports between computers. The features that are required by LSL to work in its default settings are UDP broadcasts or multi-cast on port 16571, as well as incoming TCP and UDP connections on ports 16572-16604 (although the upper ranges are only needed if you have sufficiently many LSL applications open on a single machine).
 
 
