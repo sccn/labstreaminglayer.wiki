@@ -19,6 +19,8 @@ If you can now see streams across computers, you have found the root cause. You 
 
 Another possible (although rare) reason is when you have multiple (perhaps virtual) network adapters, and the primary network adapter is not the one that can communicate with other machines. This can happen if you have a virtual machine monitor (e.g., VirtualBox) installed and configured in an unfortunate way. If this could be the case, you can test whether this is the reason by temporarily disabling the offending network adapter and rerunning the LSL check.
 
+It can also be the case that if the proper adapter is not set as the default adapter, your LSL stream will not be broadcast to the network. In order to set an adapter as default in Windows, open up 'Control Panel->Network and Internet->Network Connections'. Hit 'Alt' to bring up the menu and select 'Advanced->Advanced Settings...'. This will bring up a dialog with the available adapters listed at the top. Move the desired adapter to the top of the list (drag and drop). You will need administrator privileges to do this.
+
 If you still have connection problems your router might be configured to disable or block certain features or ports between computers. The features that are required by LSL to work in its default settings are UDP broadcasts or multi-cast on port 16571, as well as incoming TCP and UDP connections on ports 16572-16604 (although the upper ranges are only needed if you have sufficiently many LSL applications open on a single machine).
 
 
