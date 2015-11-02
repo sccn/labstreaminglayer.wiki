@@ -21,6 +21,9 @@ Another possible (although rare) reason is when you have multiple (perhaps virtu
 
 It can also be the case that if the proper adapter is not set as the default adapter, your LSL stream will not be broadcast to the network. In order to set an adapter as default in Windows, open up 'Control Panel->Network and Internet->Network Connections'. Hit 'Alt' to bring up the menu and select 'Advanced->Advanced Settings...'. This will bring up a dialog with the available adapters listed at the top. Move the desired adapter to the top of the list (drag and drop). You will need administrator privileges to do this.
 
+> ![http://sccn.ucsd.edu/images/advanced_network_settings.png]
+(http://sccn.ucsd.edu/images/advanced_network_settings.png)
+
 If you still have connection problems your router might be configured to disable or block certain features or ports between computers. The features that are required by LSL to work in its default settings are UDP broadcasts or multi-cast on port 16571, as well as incoming TCP and UDP connections on ports 16572-16604 (although the upper ranges are only needed if you have sufficiently many LSL applications open on a single machine).
 
 
