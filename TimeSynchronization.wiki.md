@@ -41,7 +41,7 @@ It is recommended that all LSL stream generators attach the following block to t
 ```xml
 
 <desc>
-  <synchronization>         # information about synchronization requirements
+  <synchronization>        # information about synchronization requirements
     <offset_mean>          # mean offset (seconds). This value should be subtracted from XDF timestamps before comparing streams. For local LSL generated events, this value is defined to be zero.
     <offset_rms>           # root-mean-square offset (seconds). Note that it is very rare for offset distributions to be Gaussian.
     <offset_median>        # median offset (seconds).
