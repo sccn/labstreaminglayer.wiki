@@ -3,7 +3,14 @@
 The lab streaming layer was originally developed to facilitate human-subject experiments that involve multi-modal data acquisition, including both brain dynamics (primarily EEG), physiology (EOG, EMG, heart rate, respiration, skin conductance, etc.), as well as behavioral data (motion capture, eye tracking, touch interaction, facial expressions, etc.) and finally environmental and program state (for example, event markers).
 
 # Supported EEG Hardware
-The majority of EEG systems on the market are currently compatible with LSL. The following systems are supported by programs included in the LSL distribution (untested systems marked with a (u)):
+The majority of EEG systems on the market are currently compatible with LSL. The following devices support LSL via vendor-provided software:
+  * [ANT eego sports](https://www.ant-neuro.com/products/eego_sports)
+  * [Cognionics (all headsets)](http://www.cognionics.com/)
+  * [InteraXon Muse](http://www.choosemuse.com/)
+  * [mBrainTrain SMARTING](http://www.mbraintrain.com/smarting/)
+  * [neuroelectrics Enobio](http://www.neuroelectrics.com/products/enobio/)
+
+The following systems are supported by programs included in the LSL distribution (untested systems marked with a (u)):
   * [ABM B-Alert X4/X10/X24 wireless](BAlert.wiki) (u)
   * [BioSemi Active II Mk1 and Mk2](Biosemi.wiki)
   * [Brain Products ActiChamp series](ActiChamp.wiki)
@@ -17,12 +24,6 @@ The majority of EEG systems on the market are currently compatible with LSL. The
   * [Neuroscan Synamp II and Synamp Wireless](Neuroscan.wiki) (u)
   * [EGI AmpServer](EGIAmpServer.wiki)
 
-The following devices support LSL via vendor-provided software:
-  * [ANT eego sports](https://www.ant-neuro.com/products/eego_sports)
-  * [Cognionics (all headsets)](http://www.cognionics.com/)
-  * [InteraXon Muse](http://www.choosemuse.com/)
-  * [mBrainTrain SMARTING](http://www.mbraintrain.com/smarting/)
-  * [neuroelectrics Enobio](http://www.neuroelectrics.com/products/enobio/)
  
 The following systems are also supported by a separate program, the [OpenViBE acquisition server](OVAS.wiki) (unstable systems marked with a (u)):
   * Brain Products QuickAmp, V-Amp, and BrainAmp series
