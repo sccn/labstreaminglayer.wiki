@@ -17,6 +17,13 @@ The majority of EEG systems on the market are currently compatible with LSL. The
   * [Neuroscan Synamp II and Synamp Wireless](Neuroscan.wiki) (u)
   * [EGI AmpServer](EGIAmpServer.wiki)
 
+The following devices support LSL via vendor-provided software:
+  * [[ANT eego sports](https://www.ant-neuro.com/products/eego_sports)
+  * Cognionics (all headsets)](http://www.cognionics.com/)
+  * [InteraXon Muse](http://www.choosemuse.com/)
+  * [mBrainTrain SMARTING](http://www.mbraintrain.com/smarting/)
+  * [neuroelectrics Enobio](http://www.neuroelectrics.com/products/enobio/)
+ 
 The following systems are also supported by a separate program, the [OpenViBE acquisition server](OVAS.wiki) (unstable systems marked with a (u)):
   * Brain Products QuickAmp, V-Amp, and BrainAmp series
   * g.USBamp
@@ -56,6 +63,12 @@ Several motion-capture systems are currently supported by LSL and included in th
 Support for standard Windows-compatible multimedia hardware is included:
   * [PC-compatible sound cards](AudioCaptureWin.wiki)
   * DirectShow-compatible video hardware
+
+# Supported Stimulus Presentation Software
+The following stimulus presentations systems are usable out of the box with LSL:
+  * [Neurobehavioral Systems Presentation](https://www.neurobs.com/)
+  * PsychToolbox (using LSL for MATLAB)
+  * PsychoPy (using LSL for Python)
 
 # Miscellaneous Hardware
 The following miscellaneous hardware is supported:
