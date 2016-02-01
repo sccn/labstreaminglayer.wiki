@@ -17,33 +17,34 @@ The following systems are supported by programs included in the LSL distribution
   * [Brain Products BrainAmp series](BrainAmpSeries.wiki)
   * [BrainVision RDA client](BrainVisionRDA.wiki)
   * [Cognionics dry/wireless](Cogionics.wiki)
+  * [EGI AmpServer](EGIAmpServer.wiki)
   * [Enobio dry/wireless](Enobio.wiki) (u)
   * [g.Tec g.USBamp](GUSBAmp.wiki)
   * g.Tec g.HIamp (u)
   * [MINDO dry/wireless](MINDO.wiki)
   * [Neuroscan Synamp II and Synamp Wireless](Neuroscan.wiki) (u)
-  * [EGI AmpServer](EGIAmpServer.wiki)
 
  
 The following systems are also supported by a separate program, the [OpenViBE acquisition server](OVAS.wiki) (unstable systems marked with a (u)):
+  * ANT Neuro ASALAB EEG
   * Brain Products QuickAmp, V-Amp, and BrainAmp series
+  * CTF/VSM (u)
+  * EGI NetAmp (u)
   * g.USBamp
   * Emotiv EPOC
   * Micromed SD LTM
   * MindMedia NeXus32
+  * Mitsar EEG 202 (u)
   * OpenEEG ModularEEG and MonolithEEG
   * TMSi Porti32 and Refa32
-  * ANT Neuro ASALAB EEG
-  * EGI NetAmp (u)
-  * Mitsar EEG 202 (u)
-  * CTF/VSM (u)
 
 # Supported Eye Tracking Hardware
 Several eye tracking systems are currently supported by LSL and included in the distribution (untested systems marked with a (u)):
+  * Eye Tribe Tracker Pro
   * [SMI iViewX](IViewX.wiki)
   * [SMI Eye Tracking Glasses](IViewNG.wiki)
-  * [Tobii Eye trackers](Tobii.wiki) (u)
   * SR Research Eyelink (very basic)
+  * [Tobii Eye trackers](Tobii.wiki) (u)
   * Custom 2-camera eye trackers (with some hacking)
 
 # Supported Human Interface Hardware
