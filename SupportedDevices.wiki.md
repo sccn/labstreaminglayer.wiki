@@ -56,15 +56,15 @@ A wide range of Windows-compatible input hardware is supported by LSL and includ
 
 # Supported Motion Capture Hardware
 Several motion-capture systems are currently supported by LSL and included in the distribution. These are:
-  * [PhaseSpace](PhaseSpace.wiki)
-  * [NaturalPoint OptiTrack](OptiTrack.wiki) (some versions)
-  * [Microsoft Kinect](KinectMocap.wiki)
   * [AMTI force plates with serial I/O](AMTIForcePlate.wiki)
+  * [PhaseSpace](PhaseSpace.wiki)
+  * [Microsoft Kinect](KinectMocap.wiki)
+  * [NaturalPoint OptiTrack](OptiTrack.wiki) (some versions)
 
 # Supported Multimedia Hardware
 Support for standard Windows-compatible multimedia hardware is included:
-  * [PC-compatible sound cards](AudioCaptureWin.wiki)
   * DirectShow-compatible video hardware
+  * [PC-compatible sound cards](AudioCaptureWin.wiki)
 
 # Supported Stimulus Presentation Software
 The following stimulus presentations systems are usable out of the box with LSL:
