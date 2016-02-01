@@ -18,7 +18,7 @@ The majority of EEG systems on the market are currently compatible with LSL. The
   * [EGI AmpServer](EGIAmpServer.wiki)
 
 The following devices support LSL via vendor-provided software:
-  * [[ANT eego sports](https://www.ant-neuro.com/products/eego_sports)
+  * [ANT eego sports](https://www.ant-neuro.com/products/eego_sports)
   * [Cognionics (all headsets)](http://www.cognionics.com/)
   * [InteraXon Muse](http://www.choosemuse.com/)
   * [mBrainTrain SMARTING](http://www.mbraintrain.com/smarting/)
