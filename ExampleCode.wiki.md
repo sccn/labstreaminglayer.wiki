@@ -15,7 +15,7 @@ Note: if you have trouble establishing communication between these programs acro
 It is recommended that you clone the repository to get the respective code (or check the [SDK mirror](ftp://sccn.ucsd.edu/pub/software/LSL/SDK/) at SCCN). The documentation is at the following locations:
   * C: [C header file](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/include/lsl_c.h)
   * C++: [C++ header file](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl/include/lsl_cpp.h)
-  * Python: [pylsl module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/pylsl.py)
+  * Python: [pylsl module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Python/pylsl/pylsl.py)
   * Java: [JavaDocs](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Java/javadoc/index.html)
   * C#: [LSL module](https://github.com/sccn/labstreaminglayer/blob/master/LSL/liblsl-Csharp/LSL.cs)
   * MATLAB: [class files](https://github.com/sccn/labstreaminglayer/tree/master/LSL/liblsl-Matlab).
