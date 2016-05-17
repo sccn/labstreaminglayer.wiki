@@ -7,7 +7,7 @@ The Tobii application is included with the full LSL distribution. It should supp
   * Make sure that your eye tracker is running and can stream data. You need to have a calibration file (.cd file) created for your subject using an external application.
 
   * Start the Tobii app. This should give you a window like the following:
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/tobii.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/tobii.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotstobii.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotstobii.png)
 
   * If the Tobii server is running on another machine than this app, you need to set the correct IP address of that machine. The port should match the default settings of the Tobii server and only needs to be changed when the server is reconfigured. Type in the file name for your calibration file.
 

@@ -5,7 +5,7 @@ The Keyboard application comes with the full LSL distribution. This program shou
 # Usage
 
   * Start the Keyboard app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/keyboard.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/keyboard.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotskeyboard.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotskeyboard.png)
 
   * Click the "Link" button to link the app to the lab network. If successful, the button should turn into "Unlink". If a firewall complains, allow the app to connect to the network.
 

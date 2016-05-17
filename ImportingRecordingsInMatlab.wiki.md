@@ -18,4 +18,4 @@ After a session has been recorded to disk using the LabRecorder or any other com
 # Documentation
 As usual in MATLAB, to get the documentation of the function, type `help load_xdf` or `doc load_xdf`. The latter will open a window like the following:
 
-![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/loadxdf-doc.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/loadxdf-doc.png)
+![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsloadxdf-doc.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsloadxdf-doc.png)

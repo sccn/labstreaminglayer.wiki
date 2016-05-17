@@ -4,7 +4,7 @@ The BrainAmpSeries application is part of the LSL distribution. The program shou
 
 # Usage
   * Start the BrainAmpSeries app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/braimampseries.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/braimampseries.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsbraimampseries.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsbraimampseries.png)
 
   * Make sure that you have correctly installed the drivers for your amplifier, and that the amplifier is plugged in, turned on, and batteries are charged (see also official brochure).
 
@@ -19,4 +19,4 @@ The BrainAmpSeries application is part of the LSL distribution. The program shou
   * Click the "Link" button. If all goes well you should now have a stream on your lab network that has name "BrainAmpSeries-0" (if you used device 0) and type "EEG", and a second one named "BrainAmpSeries-0-Markers" with type "Markers" that holds the event markers. Note that you cannot close the app while it is linked.
 
   * For subsequent uses you can save the settings in the GUI via File / Save Configuration. If the app is frequently used with different settings you might can also make a shortcut on the desktop that points to the app and appends to the Target field the snippet `-c name_of_config.cfg`, as in the following screen shot (here shown for another app):
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/cogionics-shortcut.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/cogionics-shortcut.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotscogionics-shortcut.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotscogionics-shortcut.png)

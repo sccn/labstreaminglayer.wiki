@@ -7,7 +7,7 @@ The GameController application comes with the full LSL distribution. This progra
   * Make sure that your controller is plugged in an recognized by Windows.
 
   * Start the GameController app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/gamecontroller.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/gamecontroller.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsgamecontroller.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsgamecontroller.png)
 
   * Select the desired controller from the list (it should show any currently connected and supported controller).
 
