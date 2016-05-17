@@ -8,7 +8,7 @@ Using this app is very simple:
   * Make sure that you have connected a microphone to your computer and that it is selected as the "default recording device" (you should be able to set this in your Control Panel).
 
   * Start the AudioCaptureWin app. You should see a window like the following.
-> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsaudiocapturewin.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsaudiocapturewin.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png)
 
   * Click the "Link" button to link the app to the lab network. If successful, the button should turn into "Unlink". If a firewall complains, allow the app to connect to the network.
 

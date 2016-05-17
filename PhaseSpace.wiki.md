@@ -7,7 +7,7 @@ The PhaseSpace application is included with the full LSL distribution. It should
   * Make sure that the PhaseSpace server is running, and that also the PhaseSpace Master application is running, connected to the server, and tracking markers properly. The filtering settings that you set in the PhaseSpace master apply also to the streams recorded by this application, even though they are received directly from the server machine.
 
   * Start the PhaseSpace app. This should give you a window like the following:
-> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsphasespace.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsphasespace.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/phasespace.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/phasespace.png)
 
   * Set the correct address of the PhaseSpace server machine (this should be the same as the one that is set in the master program).
 

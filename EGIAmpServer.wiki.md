@@ -7,7 +7,7 @@ The AmpServer application is included with the full LSL distribution. This progr
   * Make sure that your AmpServer is running and can correctly record from its connected amplifier(s). To connect to the Amp Server you need to purchase the Amp Server Pro SDK, see: [ftp://ftp.egi.com/pub/documentation/placards/AS_guide_8409503-50_20100421.pdf](ftp://ftp.egi.com/pub/documentation/placards/AS_guide_8409503-50_20100421.pdf), otherwise the LSL application will not work.
 
   * Start the EGIAmpServer app. You should see a window like the following.
-> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsegiampserver.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsegiampserver.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/egiampserver.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/egiampserver.png)
 
   * Make sure that you have the correct IP address of the AmpServer assigned. The ports correspond to the default settings of the server and should not require a change.
 

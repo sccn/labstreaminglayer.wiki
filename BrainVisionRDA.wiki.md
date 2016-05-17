@@ -4,7 +4,7 @@ The BrainVisionRDA application is part of the LSL distribution (original version
 
 # Usage
   * Start the BrainVisionRDA app. You should see a window like the following.
-> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsbrainvisionrda.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsbrainvisionrda.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/brainvisionrda.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/brainvisionrda.png)
 
   * Make sure that your BrainVision recorder is started, and that remote data access (RDA) is enabled in the settings/preferences (see manual).
 
@@ -13,4 +13,4 @@ The BrainVisionRDA application is part of the LSL distribution (original version
   * Click the "Link" button. If all goes well you should now have a stream on your lab network that has name "BrainVision RDA" and type "EEG", and another stream called "BrainVision RDA Markers" of type "Markers" which holds even markers. Note that you cannot close the app while it is linked.
 
   * For subsequent uses you can save the settings in the GUI via File / Save Configuration. If the app is frequently used with different settings you might can also make a shortcut on the desktop that points to the app and appends to the Target field the snippet `-c name_of_config.cfg`, as in the following screen shot (here shown for another app):
-> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotscogionics-shortcut.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotscogionics-shortcut.png)
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/cogionics-shortcut.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/cogionics-shortcut.png)

@@ -12,15 +12,15 @@ The MATLAB Viewer is a MATLAB function (vis\_stream) that is included with the f
 
   * Now type `vis_stream` to bring up the viewer GUI; it should give you a window that looks like the following. If you don't have a stream online it will finish with an error message.
 
-> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-gui.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-gui.png)
+> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-gui.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-gui.png)
 
   * Select the stream that you want to display. If you cannot see a stream that should be running (e.g., on another computer), read the Network Troubleshooting section on the NetworkConnectivity page. For a quick test, you might click OK right away to bring up the real-time view, or you might configure some of the display parameters first. Upon clicking okay you will get a window like the following:
 
-> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-initial.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-initial.png)
+> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-initial.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-initial.png)
 
 > Most likely the graph scale is initially not quite right, so you probably want to resize the data by holding down either the cursor up (scale up) or cursor down (scale down) arrow. Once you have adapted the scales and window size your display will look closer to this:
 
-> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-adapted.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-adapted.png)
+> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-adapted.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-adapted.png)
 
   * You can also adapt the time scale with the left/right cursor keys and if you have more channels than the ones that are displayed in one page, you can press page down or page up to flip through the channel pages. The number of channels per page and the initial range to display can be configured in the initial dialog.
 
@@ -30,7 +30,7 @@ The MATLAB Viewer is a MATLAB function (vis\_stream) that is included with the f
 # GUI and Command-Line Options
 The function offers a series of options that can be assigned either in the GUI, or in the command-line. To see the documentation of the options click the Help button in the GUI, which should give you a window like the following:
 
-![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-docs.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshotsvisstream-docs.png)
+![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-docs.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/visstream-docs.png)
 
 The command-line options can be passed in like in the following example:
 
