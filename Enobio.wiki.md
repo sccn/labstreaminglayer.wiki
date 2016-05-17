@@ -7,7 +7,7 @@ The Enobio application is included with the full LSL distribution. The program i
   * Make sure that the device is turned on an properly connected.
 
   * Start the Enobio app. You should see a window like the following.
-> > ![http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/enobio.png](http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/enobio.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/enobio.png](ftp://sccn.ucsd.edu/pub/LSL/media/enobio.png)
 
   * It is critical that you set the correct channel number for your device and sampling rate (they are not auto-deduced).
 

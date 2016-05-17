@@ -4,7 +4,7 @@ The SerialPort application is part of the LSL distribution. The program reads a 
 
 # Usage
   * Start the SerialPort app. You should see a window like the following.
-> > ![http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/serialport.png](http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/serialport.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/serialport.png](ftp://sccn.ucsd.edu/pub/LSL/media/serialport.png)
 
   * Make sure that your device is plugged in and that you know its COM port (you can usually check this in the Device Manage).
 
@@ -15,4 +15,4 @@ The SerialPort application is part of the LSL distribution. The program reads a 
   * Click the "Link" button. If all goes well you should now have a stream on your lab network that has the name that you entered under Stream Name and type "Raw". Note that you cannot close the app while it is linked.
 
   * For subsequent uses you can save the settings in the GUI via File / Save Configuration. If the app is frequently used with different settings you might can also make a shortcut on the desktop that points to the app and appends to the Target field the snippet `-c name_of_config.cfg`, as in the following screen shot (here shown for another app):
-> > ![http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/cogionics-shortcut.png](http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/cogionics-shortcut.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/cogionics-shortcut.png](ftp://sccn.ucsd.edu/pub/LSL/media/cogionics-shortcut.png)

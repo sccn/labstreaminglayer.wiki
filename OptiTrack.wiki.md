@@ -7,7 +7,7 @@ The OptiTrack application is included with the full LSL distribution. There are 
   * Start Arena and make sure that you are recording, you have a scene set up, data streaming is enabled, and that you are streaming the desired items (marker sets, rigid bodies, etc.).
 
   * Start the OptiTrack app for your version of Arena. The only difference between the two apps is that in version 1.4 there is an extra field for the IP address of the computer that runs this app. You should see a window like the following:
-> > ![http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/optitrack14.png](http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/optitrack14.png)     ![http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/optitrack22.png](http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/optitrack22.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/optitrack14.png](ftp://sccn.ucsd.edu/pub/LSL/media/optitrack14.png)     ![ftp://sccn.ucsd.edu/pub/LSL/media/optitrack22.png](ftp://sccn.ucsd.edu/pub/LSL/media/optitrack22.png)
 
   * Set the correct address of the Arena server. Under some circumstances you may be able to leave the field blank (but you will need to test this). For 1.4, if you are running on a computer other than the one that hosts Arena, put in the IP address of your computer; note that you may have multiple IPs if you have multiple networks or network cards attached -- you need the one that is visible to Arena.
 

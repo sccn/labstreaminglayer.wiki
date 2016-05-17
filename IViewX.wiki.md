@@ -7,7 +7,7 @@ The iViewX application is included with the full LSL distribution. It should sup
   * Make sure that your iViewX server is running, has a calibration loaded and can track gaze. Make sure that streaming of gaze packets is enabled and take note of the ports that are configured for sending and receiving data.
 
   * Start the iViewX app. This should give you a window like the following:
-> > ![http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/iviewx.png](http://wiki.labstreaminglayer.googlecode.com/hg/media/screenshots/iviewx.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/iviewx.png](ftp://sccn.ucsd.edu/pub/LSL/media/iviewx.png)
 
   * Set the correct IP address of the iViewX server application and make sure that you have the right ports assigned. The second address field should only be needed if you have multiple networks / network cards attached and you need a specific one to talk to the server.
 
