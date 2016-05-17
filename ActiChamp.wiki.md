@@ -4,7 +4,7 @@ The ActiChamp application is part of the LSL distribution. The program should su
 
 # Usage
   * Start the ActiChamp app. You should see a window like the following.
-[[actichamp.png]]
+![https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Afghanistan.svg/125px-Flag_of_Afghanistan.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Afghanistan.svg/125px-Flag_of_Afghanistan.svg.png)
 > > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/actichamp.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/actichamp.png)
 
   * Make sure that you have correctly installed the drivers for your amplifier, and that the amplifier is plugged in and ready to use (see also official brochure).
