@@ -4,7 +4,7 @@ The gUSBamp application is part of the LSL distribution. The program should supp
 
 # Usage
   * Start the gUSBamp app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsgUSBamp.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsgUSBamp.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/gUSBamp.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/gUSBamp.png)
 
   * Make sure that you have correctly installed the drivers for your amplifier, and that the amplifier is plugged in and ready to use (see also official brochure).
 
@@ -21,4 +21,4 @@ The gUSBamp application is part of the LSL distribution. The program should supp
   * Click the "Link" button. If all goes well you should now have a stream on your lab network that has name "gUSBamp-0" (if you used device 0) and type "EEG", and a second one named "gUSBamp-0-Markers" with type "Markers" that holds the event markers. Note that you cannot close the app while it is linked.
 
   * For subsequent uses you can save the settings in the GUI via File / Save Configuration. If the app is frequently used with different settings you might can also make a shortcut on the desktop that points to the app and appends to the Target field the snippet `-c name_of_config.cfg`, as in the following screen shot (here shown for another app):
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotscogionics-shortcut.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotscogionics-shortcut.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/cogionics-shortcut.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/cogionics-shortcut.png)
