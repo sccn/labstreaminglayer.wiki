@@ -1,3 +1,4 @@
+![ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/actichamp.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshots/actichamp.png)
 # Overview
 
 The ActiChamp application is part of the LSL distribution. The program should support any version of the Brain Products actiCHamp amplifier series. This program is currently untested -- please let us know if it works for you (and also if it doesn't work)!
