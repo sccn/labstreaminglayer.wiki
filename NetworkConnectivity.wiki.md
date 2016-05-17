@@ -5,13 +5,13 @@ If a computer cannot see another computer's streams, the issue is usually the fi
 To test whether the firewall is at issue, turn off both any personal firewall that you may have enabled, and then also turn off the Windows default firewall for the home or work network (if your network is declared home/work). As long as you are behind a router in a non-public network this should be safe.
 
 To turn off the Windows firewall, go to Start Menu / Control Panel / Windows Firewall / Turn Windows Firewall on or off (on the side panel) and then switch the Home or work (private) firewall to off as in the below screen shot. Do **not** turn off the public firewall, especially if you are on a laptop.
-> ![ftp://sccn.ucsd.edu/pub/LSL/media/firewall-turnoff.png](ftp://sccn.ucsd.edu/pub/LSL/media/firewall-turnoff.png)
+> ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsfirewall-turnoff.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsfirewall-turnoff.png)
 
 Do this on both computers. Note that your home or work network might accidentally be declared as public network: if this is the case your firewall status next to "Home or work (private) networks" will be listed as "Not Connected" and instead your current connection will show up under "Public networks" as in the below screen shot. You will want to correct this.
-> ![ftp://sccn.ucsd.edu/pub/LSL/media/firewall-badconfig.png](ftp://sccn.ucsd.edu/pub/LSL/media/firewall-badconfig.png)
+> ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsfirewall-badconfig.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsfirewall-badconfig.png)
 
 Keep in mind that a public wifi such as a campus network or coffee shop should always stay under public networks -- you cannot safely disable the firewall for such a network, and therefore cannot safely use LSL on a public wifi (the campus network in the picture is actually a bad example for this switchover; it shall stand here for a safe work network). A password-protected or wired home/work network should instead be placed under the home or work category, by going to Start Menu / Control Panel / Network and Sharing Center. Under "View your active networks" you should see your current network, incorrectly labeled as "public network" as in the following screen shot.
-> ![ftp://sccn.ucsd.edu/pub/LSL/media/network-reconfig-a.png](ftp://sccn.ucsd.edu/pub/LSL/media/network-reconfig-a.png)
+> ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsnetwork-reconfig-a.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsnetwork-reconfig-a.png)
 
 Click on the public network and switch it to either work or home network. Note that you may have to do this on both computers.
 

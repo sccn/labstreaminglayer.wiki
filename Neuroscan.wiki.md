@@ -9,7 +9,7 @@ Before you can use this program you need to obtain and install Neuroscan's Acces
   * Make sure that your amp is turned on and correctly connected.
 
   * Start the Neuroscan app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/neuroscan.png](ftp://sccn.ucsd.edu/pub/LSL/media/neuroscan.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsneuroscan.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsneuroscan.png)
 
   * If you have a Synamp Wireless or other amp connected via a network connection you need to type the correct IP address in. Also select the desired number of channels and sampling rate.
 
@@ -18,4 +18,4 @@ Before you can use this program you need to obtain and install Neuroscan's Acces
   * For subsequent uses you can save the desired settings from the GUI via File / Save Configuration. If the app is frequently used with different settings you might make a shortcut on the desktop that points to the app and appends to the Target field of the shortcut the snippet `-c name_of_config.cfg` to denote the name of the config file that should be loaded at startup, as in the following screenshot:
 
 
-> ![ftp://sccn.ucsd.edu/pub/LSL/media/neuroscan-screenshot.png](ftp://sccn.ucsd.edu/pub/LSL/media/neuroscan-screenshot.png)
+> ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsneuroscan-screenshot.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsneuroscan-screenshot.png)

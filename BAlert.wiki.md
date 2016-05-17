@@ -7,7 +7,7 @@ The BAlert application is included with the full LSL distribution. The program i
   * Make sure that the device is turned on an properly connected.
 
   * Start the BAlert app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/balert.png](ftp://sccn.ucsd.edu/pub/LSL/media/balert.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsbalert.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsbalert.png)
 
   * Click the "Link" button. If all goes well you should now have a stream on your lab network that has name "BAlert Xn" (n can be 4, 10 or 24) and type "EEG".
 

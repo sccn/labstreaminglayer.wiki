@@ -9,7 +9,7 @@ The BioSemi application is included with the full LSL distribution. The program 
   * Plug the BioSemi USB box into the computer and connect it via the fiber-optic cable to the amplifier (note that the cable must go into the "out" socket of the amp as the label indicates the direction of the data flow). Plug the amp into the battery box and turn it on.
 
   * Start the BioSemi app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/biosemi.png](ftp://sccn.ucsd.edu/pub/LSL/media/biosemi.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsbiosemi.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsbiosemi.png)
 
   * First-time test: The amplifier should work out of the box without having to change any settings: try to press the "Link" button to confirm that it works (you will get an error message if not). If not you are most likely using an incompatible driver. Note also that ActiView cannot be reading from the device at the same time as this app. If these considerations do not help, you might try to first test just a single amp with its speed mode set to 4 (all channels, 2KHz).
 

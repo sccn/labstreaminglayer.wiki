@@ -8,11 +8,11 @@ The Wiimote application comes with the full LSL distribution. This program shoul
 
   * Start the Wiimote app. If your Wiimote had been paired successfully the remote will emit a short hum and you will see a console window like the following.
 
-> ![ftp://sccn.ucsd.edu/pub/LSL/media/wiimote-success.png](ftp://sccn.ucsd.edu/pub/LSL/media/wiimote-success.png)
+> ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotswiimote-success.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotswiimote-success.png)
 
 > Otherwise the app will keep prompting you to first pair the Wiimote and then confirm with Enter until the bluetooth connection has succeeded.
 
-> ![ftp://sccn.ucsd.edu/pub/LSL/media/wiimote-retry.png](ftp://sccn.ucsd.edu/pub/LSL/media/wiimote-retry.png)
+> ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotswiimote-retry.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotswiimote-retry.png)
 
   * Your app should now be linked to the lab network. If a firewall complains, allow the app to connect to the network.
 

@@ -5,7 +5,7 @@ The Mouse application comes with the full LSL distribution. This program should 
 # Usage
 
   * Start the Mouse app. You should see a window like the following.
-> > ![ftp://sccn.ucsd.edu/pub/LSL/media/mouse.png](ftp://sccn.ucsd.edu/pub/LSL/media/mouse.png)
+> > ![ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsmouse.png](ftp://sccn.ucsd.edu/pub/LSL/media/screenshotsmouse.png)
 
   * Click the "Link" button to link the app to the lab network. If successful, the button should turn into "Unlink". If a firewall complains, allow the app to connect to the network.
 
