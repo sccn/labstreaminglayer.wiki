@@ -6,7 +6,7 @@ The lab streaming layer was originally developed to facilitate human-subject exp
 The majority of EEG systems on the market are currently compatible with LSL. The following devices support LSL via vendor-provided software:
   * [ANT eego sports](https://www.ant-neuro.com/products/eego_sports)
   * [Cognionics (all headsets)](http://www.cognionics.com/)
-  * [EB Neuro BE Plus PRO/LTM](http://www.ebneuro.biz/en/neurology/ebneuro/galileo-suite/be-plus-pro)
+  * [EB Neuro BE Plus LTM](http://www.ebneuro.biz/en/neurology/ebneuro/galileo-suite/be-plus-ltm)
   * [InteraXon Muse](http://www.choosemuse.com/)
   * [mBrainTrain SMARTING](http://www.mbraintrain.com/smarting/)
   * [neuroelectrics Enobio](http://www.neuroelectrics.com/products/enobio/)
