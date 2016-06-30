@@ -4,7 +4,7 @@ The LabRecorder is the default recording program that comes with LSL. It allows 
 
 # File Format
 
-The file format used by the LabRecorder is XDF. This is a new open general-purpose format that was designed concurrently with LSL and supports all features of LSL streams. The project page is [here](http://code.google.com/p/xdf/). There are importers for MATLAB (included with the distribution), EEGLAB, BCILAB, and MoBILAB (available separately on the Downloads page).
+The file format used by the LabRecorder is XDF. This is a new open general-purpose format that was designed concurrently with LSL and supports all features of LSL streams. The project page is [here](https://github.com/sccn/xdf). There are importers for MATLAB (included with the distribution), EEGLAB, BCILAB, and MoBILAB (available separately on the Downloads page).
 
 
 # Installation
