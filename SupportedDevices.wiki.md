@@ -10,6 +10,7 @@ The majority of EEG systems on the market are currently compatible with LSL. The
   * [InteraXon Muse](http://www.choosemuse.com/)
   * [mBrainTrain SMARTING](http://www.mbraintrain.com/smarting/)
   * [neuroelectrics Enobio](http://www.neuroelectrics.com/products/enobio/)
+  * [OpenBCI (all headsets)](http://docs.openbci.com/software/06-labstreaminglayer)
 
 The following systems are supported by programs included in the LSL distribution (untested systems marked with a (u)):
   * [ABM B-Alert X4/X10/X24 wireless](BAlert.wiki) (u)
