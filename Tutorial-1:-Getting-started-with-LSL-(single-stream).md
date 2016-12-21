@@ -5,10 +5,10 @@ For this tutorial you need
 * MATLAB (for visualization and data import)
 * The [LSL MATLAB Viewer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for visualizing the stream)
 * The [LSL MATLAB Importer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for loading the data into MATLAB)
-* The [LSL LabRecorder version 12.2b](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for data acquisition)
+* The [LSL LabRecorder version 12.2b](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for data acquisition )
 * The  [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming the microphone input)
 
-The LSL App can be downloaded from the ftp as .zip files. 
+The LSL App can be downloaded from the ftp as .zip files.
 
 ***
 
@@ -21,7 +21,7 @@ The LSL App can be downloaded from the ftp as .zip files.
     *	Select the AudioCaptureWin Stream, press ‘OK’
     *	You now see two line for the incoming microphone input. By default The arrow keys allow you the change the figure’s Y -axis (i.e. amplitude, up arrow, down arrow) and the X-axis (i.e. time, left arrow right arrow)
 
-* Start LabRecorder.exe. The LabRecorder stores all datastreams into a single .xdf file. 
+* Start LabRecorder.exe. The [LabRecorder] (https://github.com/sccn/labstreaminglayer/wiki/LabRecorder.wiki) stores all datastreams into a single .xdf file. 
     *	You should see the AudioCaptureStream
     *	You select which streams you want to record from by checking the check boxes next to them.
     * 	The entry in "Storage Location" shows you the file name (or file name template) where your recording will be stored. You can change this by clicking the browse button. 
