@@ -5,4 +5,4 @@
 * Tutorial 5 – Use the config file to structure your LSL experiments
 * Tutorial 6 – Use LSL in a network with multiple computers
 
-These tutorials were created for the First International LSL Workshop in Delmenhorst, and were afterwards adapted for a wider audience.  
+These tutorials were created for the First International LSL Workshop in Delmenhorst/Germany, and were afterwards adapted for a wider audience.  
