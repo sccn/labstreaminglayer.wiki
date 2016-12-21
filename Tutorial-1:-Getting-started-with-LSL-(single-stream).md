@@ -13,7 +13,8 @@ The LSL App can be downloaded from the ftp as .zip files.
 ***
 
 * Start AudioCaptureWin.exe
-    *	Press ‘Link’. You just created your first LSL stream that captures the inbuilt microphone. 
+    *	Press ‘Link’.
+    * You just created your first LSL stream that captures the inbuilt microphone. 
 
 * Start MATLAB (we use here Version 12) and change to the directory MATLAB viewer
     *	Run the vis_stream.m script: type ‘vis_stream’
