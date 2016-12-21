@@ -41,11 +41,43 @@ Make sure that you have connected a microphone to your computer and that it is s
     *	Click "Stop" to end the recording. 
 
 * In MATLAB change to the directory of MATLAB Importer
-    *	Load the xdf file you just recorded: data=load_xdf(‘C:\Recordings\CurrentStudy\exp18\untitled.xdf’)
-    *	Familiarize yourself with the data structure
-    *	The structure holds all recorded LSL streams ( in this case only one)
+    *	To load the xdf file type
+`data=load_xdf(‘C:\Recordings\CurrentStudy\exp18\untitled.xdf’)`
+    * Familiarize yourself with the data structure. The structure holds all recorded LSL streams ( in this case only one)
         *	.info contains all meta information about the stream
         *	.time_stamps contains the timing information
         *	.time_series contains the data
-        *	Visualize the data with the corresponding time axis
+
+    * To see the metadata of the stream type
+`data{1}.info`
+
+which will look like this:
+
+               name: 'AudioCaptureWin'
+               type: 'Audio'
+      channel_count: '2'
+      nominal_srate: '44100'
+     channel_format: 'float32'
+          source_id: 'neuro-st5{3.0.1.00000001}.{A3ED9185-1E02-411C-B11B-05D92F25CEF4}'
+            version: '1'
+         created_at: '664014.051553344'
+                uid: '823b227b-737c-46f5-9d9c-cd52baafbe9a'
+         session_id: 'default'
+           hostname: 'neuro-st5'
+          v4address: [1x1 struct]
+        v4data_port: '16572'
+     v4service_port: '16572'
+          v6address: [1x1 struct]
+        v6data_port: '16572'
+     v6service_port: '16572'
+               desc: [1x1 struct]
+      clock_offsets: [1x1 struct]
+    first_timestamp: '-1'
+     last_timestamp: '0'
+       sample_count: '0'
+
+
+***
+
+* Visualize the data with the corresponding time axis
  
