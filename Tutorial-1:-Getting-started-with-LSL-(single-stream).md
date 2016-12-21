@@ -1,4 +1,4 @@
-In this tutorial you get to know the basic building blocks of LSL. 
+In this tutorial you get to know the basic building blocks of LSL. You will open an LSL stream of the microphone of your computer, save it to a xdf file using the LabRecorder and load the resulting file data into MATLAB. 
 
 For this tutorial you need  
 * A Windows Computer with a microphone 
@@ -10,10 +10,18 @@ For this tutorial you need
 
 The LSL App can be downloaded from the ftp as .zip files. 
 
+Make sure that you have connected a microphone to your computer and that it is selected as the "default recording device" (you should be able to set this in your Control Panel).
+
 ***
 
 * Start AudioCaptureWin.exe
-    * Press ‘Link’.
+     * You should see a window like the following.
+> > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png)
+
+     * Click the "Link" button to link the app to the lab network. If successful, the button should turn into "Unlink". If a firewall complains, allow the app to connect to the network.
+
+    * You should now have a stream on your lab network that has type "Audio" and its name is "AudioCaptureWin". Note that you cannot close the app while it is linked.
+    
     * You just created your first LSL stream that captures the microphone of your PC. 
 
 * Start MATLAB (we use here Version 12) and change to the directory MATLAB viewer
