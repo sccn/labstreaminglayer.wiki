@@ -79,5 +79,5 @@ which will look like this:
 
 ***
 
-* Visualize the data with the corresponding time axis
+* Visualize the data
  
