@@ -35,11 +35,11 @@ Now we conduct a little experiment in which we record button presses and microph
 The load_xdf function provides several advanced options for time synchronization, support for breaks in the data, as well as other defects (see help load_xdf). 
 
 ***
-For EEGlab users there is and xdf import plugin. If you want to try you can change into the EEGlab folder /LSL-Workshop/eeglab14_6_5b/ eeglab14_6_5b. 
-•	Start EEG lab
-•	You can load the data either from the gui or the command line
-o	EEG=pop_loadxdf(filepath,’streamtype’, ‘Audio’)
-o	Specify in this case that the stream has the type ‘Audio’
-o	With the option ‘exclude_markerstreams’ you can select to exclude some marker streams if needed
-•	You now can use the standard functionality of EEGLab such as data visualization or  epoching
+For EEGlab users there is and xdf_import plugin. 
+* Start EEG lab
+* You can load the data either from the gui or the command line
+* EEG=pop_loadxdf(filepath,’streamtype’, ‘Audio’)
+* Specify in this case that the stream has the type ‘Audio’
+* With the option ‘exclude_markerstreams’ you can select to exclude some marker streams if needed
+* You now can use the standard functionality of EEGLab such as data visualization or  epoching
 
