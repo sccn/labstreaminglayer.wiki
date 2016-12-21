@@ -32,8 +32,8 @@ For this tutorial you need
     *	Load the xdf file you just recorded: data=load_xdf(‘C:\yourfilepath\’)
     *	Familiarize yourself with the data structure
     *	The structure holds all recorded LSL streams ( in this case only one)
-    *	.info contains all meta information about the stream
-    *	.time_stamps contains the timing information
-    *	.time_series contains the data
-    *	Visualize the data with the corresponding time axis
+        *	.info contains all meta information about the stream
+        *	.time_stamps contains the timing information
+        *	.time_series contains the data
+        *	Visualize the data with the corresponding time axis
  
