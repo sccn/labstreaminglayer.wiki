@@ -8,13 +8,13 @@ For this tutorial you need
 * The [LSL LabRecorder version 12.2b](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for data acquisition )
 * The  [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming the microphone input)
 
-The LSL App can be downloaded from the ftp as .zip files.
+The LSL App can be downloaded from the ftp as .zip files. 
 
 ***
 
 * Start AudioCaptureWin.exe
-    *	Press ‘Link’.
-    * You just created your first LSL stream that captures the inbuilt microphone. 
+    * Press ‘Link’.
+    * You just created your first LSL stream that captures the microphone of your PC. 
 
 * Start MATLAB (we use here Version 12) and change to the directory MATLAB viewer
     *	Run the vis_stream.m script: type ‘vis_stream’
