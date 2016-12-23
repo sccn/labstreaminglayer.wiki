@@ -58,7 +58,7 @@ which will look like this:
       channel_count: '2'
       nominal_srate: '44100'
      channel_format: 'float32'
-          source_id: 'neuro-st5{3.0.1.00000001}.{A3ED9185-1E02-411C-B11B-05D92F25CEF4}'
+          source_id: 'laptop-st5'
             version: '1'
          created_at: '664014.051553344'
                 uid: '823b227b-737c-46f5-9d9c-cd52baafbe9a'
