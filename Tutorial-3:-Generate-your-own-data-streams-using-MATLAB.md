@@ -26,15 +26,16 @@ First we send a random stream of data of the type EEG.
 * In the Lab Recorder you should see the ‘BioSemi’ stream
 * Record a short piece of data and load it again into MATLAB (see next lines)
     *	While the script is running MATLAB is not responsive for anything else
-    *	You can stop the execution of the script with ‘Strg – C’ (Control-C)
+    *	You can stop the execution of the script with 'Control-C'
 
+***
 Now we send a marker stream.
 * Open the SendStringMarker.m script. This shows how an irregular marker stream can be used, e.g. for sending event trigger 
-*	Run the script 
-*	In the LabRecorder you should see the stream ‘MyMarkerStream’
-*	Record a short piece of data and load it again into MATLAB (see next lines)
-*	While the script is running MATLAB is not responsive for anything else
-*	You can stop the execution of the script with ‘Strg – C’ (Control-C)
+* Run the script 
+* In the LabRecorder you should see the stream ‘MyMarkerStream’
+* Record a short piece of data and load it again into MATLAB (see next lines)
+* While the script is running MATLAB is not responsive for anything else
+* You can stop the execution of the script with 'Control-C'
 
 Now we adapt the SendStringMarker script so that we have a small experiment. Send 15 tones (use beep.m) with an increasing ITI (start with 500msec between the first and the second tone and increase by 100 msec)
 *	Send an individual marker (including the trial number) for each tone
