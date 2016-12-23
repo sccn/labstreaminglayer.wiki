@@ -37,6 +37,7 @@ Now we send a marker stream.
 * While the script is running MATLAB is not responsive for anything else
 * You can stop the execution of the script with 'Control-C'
 
+***
 Now we adapt the SendStringMarker script so that we have a small experiment. Send 15 tones (use beep.m) with an increasing ITI (start with 500msec between the first and the second tone and increase by 100 msec)
 *	Send an individual marker (including the trial number) for each tone
 *	Use the ‘Input’ function to interrupt the script after it has been started. This allows you to start the LabRecorder after the stream was established and before the actual experiment is started
@@ -45,3 +46,5 @@ Now we adapt the SendStringMarker script so that we have a small experiment. Sen
 *	Start the recording and continue the experiment script
 *	Analyze the data in MATLAB as before (you might need to change to the ‘MATLAB Import‘ folder)
 *	Check for the marker stream whether the time difference between two successive markers is as expected. You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset. 
+
+The timing of this experiment will be rather poor as the pause function does not provide accurate timing. 
