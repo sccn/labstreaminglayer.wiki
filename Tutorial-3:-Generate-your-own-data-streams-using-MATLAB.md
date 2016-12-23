@@ -47,4 +47,4 @@ Now we adapt the SendStringMarker script so that we have a small experiment. Sen
 *	Analyze the data in MATLAB as before (you might need to change to the ‘MATLAB Import‘ folder)
 *	Check for the marker stream whether the time difference between two successive markers is as expected. You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset. 
 
-The timing of this experiment will be rather poor as the pause function does not provide accurate timing. 
+The timing of this experiment will be rather poor as the pause.m function does not provide accurate timing. 
