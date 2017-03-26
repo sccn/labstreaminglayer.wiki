@@ -1,4 +1,4 @@
-LSL provides the possibility to easily generate your own data and marker streams. [Here] (https://github.com/sccn/labstreaminglayer/wiki/ExampleCode.wiki) you can find examples for how to send or receive data for several programming languages including C, C++, Python, MATLAB, Java and C#. We will use here some MATLAB examples to convey the general principle. 
+LSL provides the possibility to easily generate your own data and marker streams. [Here](https://github.com/sccn/labstreaminglayer/wiki/ExampleCode.wiki) you can find examples for how to send or receive data for several programming languages including C, C++, Python, MATLAB, Java and C#. We will use here some MATLAB examples to convey the general principle. 
 
 ***
 For this tutorial you need  
