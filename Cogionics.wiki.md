@@ -2,6 +2,14 @@
 
 The Cognionics application is included with the full LSL distribution. The program should support the current generation of dry/wireless EEG systems by Cognionics (http://cognionics.com/) that use the Bluetooth serial port profile.
 
+The current version of the Cognionics Data Acquisition Software contains a built-in outlet for LSL. Once you have successfully connected to your EEG system, simply hit the 'Start LabStreamingLayer' button to begin data output. You may see a Windows Firewall warning and need to enable network access.
+
+The Cognionics data stream should be immediately accessible on the local machine and across the network.
+
+The current version uses a float32 data type which is well supported. Channel order is identical to the that presented by the [[Data Acquisition Software]] including the accelerometer, auxiliary box, packet counter and trigger. EEG data is scaled to micro Volts. 
+
+Please contact Cognionics at info@cognionics.com if you experience issues connecting a Cognionics headset to LSL.
+
 # Usage
   * Make sure that the headset is powered on and paired with the computer (pairing code 0000). If necessary, please consult your operating system documentation on how to pair a device with your computer (on Windows, it essentially amounts to right-clicking the Bluetooth icon in the systray, selecting "Add Device...", picking the Cognionics device, selecting the "pair with a pairing code" option, typing in 0000, and waiting until the device is successfully added. As the device is getting paired, it is being assigned a COM port (a.k.a. serial port) number by your OS. On Windows, you see the assigned port number as a pop-up notification in your taskbar (saying something along the lines of "COM3" or some other number). You can also look it up in the device properties after it has been added.
 
