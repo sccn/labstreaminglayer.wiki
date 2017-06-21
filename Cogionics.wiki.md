@@ -6,7 +6,7 @@ The current version of the Cognionics Data Acquisition Software contains a built
 
 The Cognionics data stream should be immediately accessible on the local machine and across the network.
 
-The current version uses a float32 data type which is well supported. Channel order is identical to the that presented by the [[Data Acquisition Software]] including the accelerometer, auxiliary box, packet counter and trigger. EEG data is scaled to micro Volts. 
+The current version uses a float32 data type which is well supported. Channel order is identical to the that presented by the Data Acquisition Software including the accelerometer, auxiliary box, packet counter and trigger. EEG data is scaled to micro Volts. 
 
 Please contact Cognionics at info@cognionics.com if you experience issues connecting a Cognionics headset to LSL.
 
