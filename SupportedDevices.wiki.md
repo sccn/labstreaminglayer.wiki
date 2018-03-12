@@ -71,6 +71,7 @@ Support for standard Windows-compatible multimedia hardware is included:
 # Supported Stimulus Presentation Software
 The following stimulus presentations systems are usable out of the box with LSL:
   * [Neurobehavioral Systems Presentation](https://www.neurobs.com/)
+  * [iMotions](https://www.imotions.com/)
   * Psychopy (using LSL for Python)
   * PsychToolbox (using LSL for MATLAB)
   * Unity (using LSL for C#)
