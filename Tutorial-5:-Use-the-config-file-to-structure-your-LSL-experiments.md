@@ -1,0 +1,1 @@
+The LabRecorder supports you in structuring your recording session using a config file
