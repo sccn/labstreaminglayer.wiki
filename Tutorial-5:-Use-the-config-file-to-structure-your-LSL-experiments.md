@@ -25,5 +25,15 @@ This is optionally a list of streams that are required for the recording;
  where the format is identical to what the LabRecorder displays in the "Record from streams" list.
 
 ## Block Name 
+This is optionally a list of blocks that make up a recording session. The blocks are displayed in 
+a list box where the experiment can select a block before pressing record. If used, the blocks 
+may serve as a reminder of where they are in the experiment, but more practically, can be 
+used to determine the file name of the recording. Power users can define scriptable actions 
+associated with selecting a block or pressing Start/Stop for a given block (e.g., for remote 
+control).
+
+The syntax is as in: 
+
+`SessionBlocks = [Training,PreBaseline,MainSection,PostBaseline]`
 
 
