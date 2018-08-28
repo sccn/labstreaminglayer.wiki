@@ -9,7 +9,7 @@ The file format used by the LabRecorder is XDF. This is a new open general-purpo
 
 # Installation
 
-The latest Pre-compiled build is here: ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.12c.zip
+The latest Pre-compiled build is here: ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.13.zip
 
 This program requires that you have installed either [Python-2.6](http://www.python.org/ftp/python/2.6/python-2.6.msi) and [PySide for Python 2.6](http://releases.qt-project.org/pyside/PySide-1.1.1qt474.win32-py2.6.exe) or [Python-2.7](http://www.python.org/ftp/python/2.7/python-2.7.msi) and [PySide for Python 2.7](http://releases.qt-project.org/pyside/PySide-1.1.1qt474.win32-py2.7.exe) (note: if any of the links are broken, just google for Python or Pyside, respectively). If you are using SNAP for experiment design, we recommend Python 2.7 (in fact you might want to install the SNAP runtime first, which includes the packages needed by the LabRecorder).
 
