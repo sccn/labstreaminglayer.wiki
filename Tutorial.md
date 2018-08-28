@@ -4,7 +4,7 @@ The tutorial page is currently in preparation.
 * [Tutorial 2: Getting started with LSL (multiple streams)](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-2:-Getting-started-with-LSL-(multiple-streams))
 * [Tutorial 3: Generate your own data streams using MATLAB](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-3:-Generate-your-own-data-streams-using-MATLAB)
 * [Tutorial 4: Receive data streams in MATLAB](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-4:-Receive-Data-streams-in-MATLAB)
-* Tutorial 5: Use the config file to structure your LSL experiments
+* [Tutorial 5: Use the config file to structure your LSL experiments](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-5:-Use-the-config-file-to-structure-your-LSL-experiments)
 * Tutorial 6: Use LSL in a network with multiple computers
 
 These tutorials were created for the First International LSL Workshop in Delmenhorst/Germany, and were afterwards adapted for a wider audience.  
