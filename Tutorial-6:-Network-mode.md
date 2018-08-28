@@ -21,18 +21,18 @@ other by typing ‘ping xxx.xxx.xxx.xxx’ (where xx is the IP address of the ot
 *  Create a config file for your specific setup 
 *  Run AudioCaptureWin on the different machines  
 *  Run LabRecorder on one of the machines 
-*  Rune Keyboard app on one of the machines 
-*  You should see the audio capture streams from all machines and the keyboard stream 
-  Repeat the experiment from exercise 2 
-o  Start the LabRecorder 
-o  Press in the keys on the machines that runs the Keyboard app 
-o  Pronounce the letters loud enough so that your voice gets picked up by all the microphones 
+*  Run Keyboard Capture app on one of the machines 
+*  In the LabRecorder, you should see the audio capture and keyboard streams from all machines 
+*  Repeat the experiment from tutorial 2
+    *  Start the LabRecorder 
+    *  Press in the keys on the machines that runs the Keyboard app 
+    *  Pronounce the letters loud enough so that your voice gets picked up by all the microphones 
 that are currently in use.  
-o  Stop the LabRecorder 
-  Load the resulting .xdf file into MATLAB 
-o  You should see one marker stream (from the keyboard) 
-o  You should see several audio streams (.info provides more information about the origin of 
+    *  Stop the LabRecorder 
+*  Load the resulting .xdf file into MATLAB 
+    *  You should see one marker stream (from the keyboard) 
+    *  You should see several audio streams (.info provides more information about the origin of 
 each stream).  
-o  Visualize the different audio streams 
-o  Given that the input signal was identical for all microphones we expect that the different 
+    *  Visualize the different audio streams 
+    *  Given that the input signal was identical for all microphones we expect that the different 
 traces overlap. Mind the sampling rate of the audio stream (>44000 Hz).  
