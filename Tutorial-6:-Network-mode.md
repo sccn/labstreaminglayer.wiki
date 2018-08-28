@@ -1,6 +1,6 @@
 LSL can record data from several data sources in a network. E.g. one laptop runs the stimulus presentation sending our a marker stream, a second computer runs the EEG acquisition software, sending out an EEG stream and a third computer is running the LabRecorder to store the data. 
 
-In this tutorial you will learn.... 
+In this tutorial you will learn to record several audio streams that originate from different computers. 
 
 * Connect several computers via a network. You can either use a local wifi - or you can connect several computers using one of the routers 
 *  Make sure that the different machines are connected to each other 
@@ -23,7 +23,7 @@ other by typing ‘ping xxx.xxx.xxx.xxx’ (where xx is the IP address of the ot
 *  Run LabRecorder on one of the machines 
 *  Run Keyboard Capture app on one of the machines 
 *  In the LabRecorder, you should see the audio capture and keyboard streams from all machines 
-*  Repeat the experiment from tutorial 2
+*  Repeat the experiment from [tutorial 2](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-2:-Getting-started-with-LSL-(multiple-streams))
     *  Start the LabRecorder 
     *  Press in the keys on the machines that runs the Keyboard app 
     *  Pronounce the letters loud enough so that your voice gets picked up by all the microphones 
