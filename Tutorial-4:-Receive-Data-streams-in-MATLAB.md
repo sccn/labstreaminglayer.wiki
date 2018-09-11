@@ -7,6 +7,7 @@ For this tutorial you need
 * MATLAB 
 * The [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming the microphone input)
 * The [LSL Keyboard App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming key presses and releases)
+* The [LSL Mouse App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming mouse button presses and releases and mouse positions)
 You could use the LabRecorder for saving all data streams for an offline analysis of the data. 
 
 The LSL App can be downloaded from the ftp as .zip files. 
@@ -97,6 +98,12 @@ The statement will look for the first stream of the type Markers. But, this is n
 while isempty(result)
     result = lsl_resolve_byprop(lib,'name','MousePosition'); 
 ```
+or alternatively for the mouse buttons
+```
+while isempty(result)
+    result = lsl_resolve_byprop(lib,'name','MouseButtons'); 
+```
+
 Mark that in the example code below the while loop is also changed, to present the mouse positions on the command line correctly. 
 ```
 % instantiate the library
