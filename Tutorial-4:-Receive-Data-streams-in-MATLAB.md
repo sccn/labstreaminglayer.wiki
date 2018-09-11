@@ -13,17 +13,16 @@ The LSL App can be downloaded from the ftp as .zip files.
 
 ***
 * Start LabRecorder.exe
-* Start AudioCaptureWin.exe
-* Start Keyboard.exe
+* Start AudioCaptureWin.exe; Press ‘Link’
+* Start Keyboard.exe; Press ‘Link’
 
 ***
- 
 
-In MATLAB you 
-* instantiate the library
-* look for the stream (in this example of type EEG)
-* create the inlet
-* get data from the inlet
+For receiving a data stream in MATLAB you: 
+* Instantiate the library
+* Look for the stream (in this example of type Audio)
+* Create the inlet
+* Get data from the inlet
 ```
 %% instantiate the library
 disp('Loading the library...');
@@ -33,7 +32,7 @@ lib = lsl_loadlib();
 disp('Resolving an EEG stream...');
 result = {};
 while isempty(result)
-    result = lsl_resolve_byprop(lib,'type','EEG'); end
+    result = lsl_resolve_byprop(lib,'type','Audio'); end
 
 % create a new inlet
 disp('Opening an inlet...');
