@@ -1,6 +1,6 @@
 LSL also provides the possibility to easily read in data streams with the programming language of your choice (almost). [Here](https://github.com/sccn/labstreaminglayer/wiki/ExampleCode.wiki) you can find example code on how to receive (and send) data for different programming languages (C, C++, Python, Java, C#, Matlab).
 
-In this tutorial, you will learn how to receive a data stream and a marker stream in MATLAB,  and how to control data recording based on an event in the marker stream. 
+In this tutorial, you will learn how to receive data streams and marker streams in MATLAB. 
 
 For this tutorial you need  
 * A Windows Computer with a microphone (For this tutorial you should reduce the sampling frequency of your audio interface. )
@@ -131,4 +131,5 @@ end
 ```
 On the command line, you should now see the x and y coordinates of your mouse and the time stamps of the data. Note, that this is not a continuous data stream, data is only generated while you are moving the mouse. 
 ***
-Now we combine the two above examples so that you can perform data processing
+
+Now we combine the two above examples to preform online data processing (https://github.com/sccn/labstreaminglayer/wiki/Tutorial-4:-Process-Data-streams-in-MATLAB)
