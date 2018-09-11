@@ -17,7 +17,6 @@ The LSL App can be downloaded from the ftp as .zip files.
 * Start Keyboard.exe; Press ‘Link’
 
 ***
-
 For receiving a data stream in MATLAB you: 
 * Instantiate the library
 * Look for the stream (in this example of type Audio)
@@ -47,3 +46,50 @@ while true
     fprintf('%.5f\n',ts);
 end
 ```
+***
+Execute this code to see the incoming data on the command line. You can stop the executing of the code with'Control-C'
+***
+For receiving a marker stream in MATLAB you: 
+* Instantiate the library
+* Look for the stream (in this example of type Marker)
+* Create the inlet
+* Get data from the inlet
+
+```
+%% instantiate the library
+disp('Loading the library...');
+lib = lsl_loadlib();
+ 
+% resolve a data stream...
+disp('Resolving an Marker stream...');
+result = {};
+while isempty(result)
+    result = lsl_resolve_byprop(lib,'type','Markers'); 
+end
+
+% create a new inlet
+disp('Opening an inlet...');
+data_inlet = lsl_inlet(result{1});
+
+% resolve a marker stream...
+disp('Resolving an marker stream...');
+result = {};
+while isempty(result)
+    result = lsl_resolve_byprop(lib,'type','Marker'); 
+end
+
+% create a new inlet
+disp('Opening an inlet...');
+marker_inlet = lsl_inlet(result{1});
+
+ 
+disp('Now receiving data...');
+while true
+    % get data from the inlet
+    [vec,ts] = inlet.pull_sample();
+    % and display it
+    fprintf('%.2f\t',vec);
+    fprintf('%.5f\n',ts);
+end
+```
+Execute this code to see the incoming data on the command line. Every time you press or release a key on your keyboard you should see a new line in the command line displaying the name of the key, whether it is pressed or released and the time of the keypress. You can stop the executing of the code with 'Control-C'-
