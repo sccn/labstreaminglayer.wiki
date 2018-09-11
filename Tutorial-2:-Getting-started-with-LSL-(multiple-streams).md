@@ -131,10 +131,12 @@ To visualize the results you can type: Note, the order of streams might be rever
 
 ```
 figure;
-plot(data{1}.time_stamps,data{1}.time_series)
+plot(data{1}.time_stamps, data{1}.time_series)
 hold all
-plot(data{2}.time_stamps,zeros(size(data{2}.time_stamps)),'o', 'LineWidth',2)
+plot(data{2}.time_stamps, zeros(size(data{2}.time_stamps)),'o', 'LineWidth',2)
 ```
+![](https://cloudstorage.uni-oldenburg.de/s/qmtP6MtLgJ3qa4x/preview)
+
 ***
 For EEGlab users there is and xdf_import plugin. 
 * Start EEG lab
