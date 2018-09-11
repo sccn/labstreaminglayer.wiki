@@ -1,4 +1,4 @@
-LSL also provides the possibility to easily read in data streams. [Here](https://github.com/sccn/labstreaminglayer/wiki/ExampleCode.wiki) you can find example code on how to receive (and send) data for different programming languages (C, C++, Python, Java, C#, Matlab).
+LSL also provides the possibility to easily read in data streams with the programming language of your choice (almost). [Here](https://github.com/sccn/labstreaminglayer/wiki/ExampleCode.wiki) you can find example code on how to receive (and send) data for different programming languages (C, C++, Python, Java, C#, Matlab).
 
 In this tutorial, you will learn how to receive a data stream and a marker stream in MATLAB,  and how to control data recording based on an event in the marker stream. 
 
