@@ -38,14 +38,15 @@ Now we conduct a little experiment in which we record button presses and microph
     {1×1 struct}    {1×1 struct}
 ```
 
-type  `data{1}` to see the first stream
+type  `data{1}` to see the first stream. The structure contains additional information that describes this stream in more detail (see below), the time series (i.e. the actual audio data, here a mono recording) and the corresponding time stamps (i.e. for each data sample you have the exact time when this sample was acquired. 
 ```
     info: [1×1 struct]
     segments: [1×1 struct]
     time_series: [1×667233 single]
     time_stamps: [1×667233 double]
 ```
-type  `data{1}.info` to see more details. Here the first stream is the Audio. The order of streams could be different for your experiment. 
+Here the first stream is the Audio (The order of streams could be different for your experiment). 
+type  `data{1}.info` to see more details. You see the name and type of the stream, the nominal_srate (i.e. the sampling rate the device is intending to send), the source_id etc. 
 
 ```
   struct with fields:
