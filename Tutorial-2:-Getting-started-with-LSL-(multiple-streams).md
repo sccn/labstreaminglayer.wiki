@@ -30,6 +30,8 @@ Now we conduct a little experiment in which we record button presses and microph
     * Load the .xdf file you just recorded: 
       `data=load_xdf(‘C:\yourfilepath\’) `
 
+The load_xdf function provides several advanced options for time synchronization, support for breaks in the data, as well as other defects (see help load_xdf), that are beyond this tutorial. 
+
     * You should see that the resulting cell array contains two entries
 ```data =
    
@@ -38,7 +40,8 @@ Now we conduct a little experiment in which we record button presses and microph
     {1×1 struct}    {1×1 struct}
 ```
 
-type  `data{1}` to see the first stream. The structure contains additional information that describes this stream in more detail (see below), the time series (i.e. the actual audio data, here a mono recording) and the corresponding time stamps (i.e. for each data sample you have the exact time when this sample was acquired. 
+type  `data{1}` to see the first stream. The info structure contains additional information that describes this stream in more detail (see below), the time series (i.e. the actual audio data, here a mono recording) and the corresponding time stamps (i.e. for each data sample you have the exact time when this sample was acquired. 
+
 ```
     info: [1×1 struct]
     segments: [1×1 struct]
@@ -75,7 +78,7 @@ type  `data{1}.info` to see more details. You see the name and type of the strea
        sample_count: '667233'
     effective_srate: 4.4099e+04
 ```
-type  `data{2}` to see the second stream    
+type  `data{2}` to see the second stream. The second stream is the Keyboard stream. In time_series you find which key was used and whether it was pressed or released. In time_stamps you find the corresponding time steps of when the key was pressed or released. 
 ``` 
     info: [1×1 struct]
     time_series: {1×20 cell}
@@ -115,7 +118,6 @@ type  `data{2}.info` to see more details.
     * Marker stream of the button presses (type 'marker')
     * Visualize the results (markers and audio)
 
-The load_xdf function provides several advanced options for time synchronization, support for breaks in the data, as well as other defects (see help load_xdf). 
 
 ***
 
