@@ -114,6 +114,15 @@ type  `data{2}.info` to see more details.
      last_timestamp: '438276.141606314'
        sample_count: '20'
 ```
+Check the first 6 entries of your marker stream by typing `data{2}.time_series(1:6)` you should see something like. 
+
+```
+
+  1×6 cell array
+
+    {'A pressed'}    {'A released'}    {'S pressed'}    {'S released'}    {'D pressed'}    {'D released'}
+```
+
 
     * Marker stream of the button presses (type 'marker')
     * Visualize the results (markers and audio)
