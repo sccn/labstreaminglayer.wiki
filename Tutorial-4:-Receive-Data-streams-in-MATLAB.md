@@ -133,4 +133,5 @@ end
 On the command line, you should now see the x and y coordinates of your mouse and the time stamps of the data. Note, that this is not a continuous data stream, data is only generated while you are moving the mouse. 
 ***
 
-Now we combine the two above examples to preform online data processing (https://github.com/sccn/labstreaminglayer/wiki/Tutorial-4:-Process-Data-streams-in-MATLAB)
+
+In [Tutorial 4b](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-4:-Process-Data-streams-in-MATLAB)we combine the above examples to preform online data processing depending on some incoming marker event.
