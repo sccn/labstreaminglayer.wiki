@@ -32,12 +32,85 @@ Now we conduct a little experiment in which we record button presses and microph
 
     * You should see that the resulting cell array contains two entries
 ```data =
+   
+1×2 cell array
 
-  1×2 cell array
+    {1×1 struct}    {1×1 struct}
+```
 
-    {1×1 struct}    {1×1 struct}```
+type  `data{1}` to see the first stream
+```
+    info: [1×1 struct]
+    segments: [1×1 struct]
+    time_series: [1×667233 single]
+    time_stamps: [1×667233 double]
+```
+type  `data{1}.info` to see more details. Here the first stream is the Audio. The order of streams could be different for your experiment. 
 
-    * Continuous signal of the audio stream (type 'audio')
+```
+  struct with fields:
+
+               name: 'AudioCaptureWin'
+               type: 'Audio'
+      channel_count: '1'
+      nominal_srate: '44100'
+     channel_format: 'float32'
+          source_id: 'DESKTOP-I9R6TCB{0.0.1.00000000}.{9349f85e-b1ac-40d9-a83f-3c3cf9edbd91}'
+            version: '1.1000000000000001'
+         created_at: '437615.75132321799'
+                uid: 'fdb68f1e-c192-486c-a289-871506575d60'
+         session_id: 'default'
+           hostname: 'DESKTOP-I9R6TCB'
+          v4address: [1×1 struct]
+        v4data_port: '16573'
+     v4service_port: '16579'
+          v6address: [1×1 struct]
+        v6data_port: '16573'
+     v6service_port: '16579'
+               desc: [1×1 struct]
+      clock_offsets: [1×1 struct]
+    first_timestamp: '438262.4887584534'
+     last_timestamp: '438277.6188940192'
+       sample_count: '667233'
+    effective_srate: 4.4099e+04
+```
+type  `data{2}` to see the second stream    
+``` 
+    info: [1×1 struct]
+    time_series: {1×20 cell}
+    time_stamps: [1×20 double]
+```
+
+type  `data{2}.info` to see more details. 
+
+
+```
+  struct with fields:
+
+               name: 'Keyboard'
+               type: 'Markers'
+      channel_count: '1'
+      nominal_srate: '0'
+     channel_format: 'string'
+          source_id: 'KeyboardCapture_DESKTOP-I9R6TCB'
+            version: '1.1000000000000001'
+         created_at: '437621.11354082898'
+                uid: 'ea8b74eb-7101-4543-87f3-1337ecabea6b'
+         session_id: 'default'
+           hostname: 'DESKTOP-I9R6TCB'
+          v4address: [1×1 struct]
+        v4data_port: '16574'
+     v4service_port: '16581'
+          v6address: [1×1 struct]
+        v6data_port: '16574'
+     v6service_port: '16581'
+               desc: [1×1 struct]
+      clock_offsets: [1×1 struct]
+    first_timestamp: '438265.853400029'
+     last_timestamp: '438276.141606314'
+       sample_count: '20'
+```
+
     * Marker stream of the button presses (type 'marker')
     * Visualize the results (markers and audio)
 
