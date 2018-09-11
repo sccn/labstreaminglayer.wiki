@@ -122,5 +122,6 @@ while true
     fprintf('%.5f\n',ts);
 end
 ```
+On the command line, you should now see the x and y coordinates of your mouse and the time stamps of the data. Note, that this is not a continuous data stream, data is only generated while you are moving the mouse. 
 ***
 Now we combine the two above examples so that you can perform data processing
