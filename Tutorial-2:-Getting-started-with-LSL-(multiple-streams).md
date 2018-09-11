@@ -141,6 +141,19 @@ plot(data{2}.time_stamps, zeros(size(data{2}.time_stamps)),'o', 'LineWidth',2)
 The audio data is shown in blue. You can nicely see the moments when a letter was pronounced. 
 The orange markers indicate key presses and releases (not differentiated here). The key was press before the utterance of the letter and released right after. 
 
+In the following we make the plot a bit nicer. To get an easier interpretable x-axis we subtract from both time stamp vectors the first value, so that the time vector starts at zero. Note, we have to subtract the save value from both so that their respective time axis correspond (in this case we use the first time stamp of the audio stream). 
+To differentiate key presses and releases more easily we plot them with different symbols. It is save to asume here that the odd entries in our vector correspond to the button presses and the even values to the releases. 
+
+```
+figure;
+plot(data{1}.time_stamps-data{1}.time_stamps(1), data{1}.time_series)
+hold all
+plot(data{1}.time_stamps(1:2:end)-data{1}.time_stamps(1), zeros(size(data{2}.time_stamps(1:2:end)))-0.1,'o', 'LineWidth',2)
+plot(data{2}.time_stamps(2:2:end)-data{1}.time_stamps(1), zeros(size(data{2}.time_stamps(1:2:end)))+0.1,'v', 'LineWidth',2)
+legend({'Audio', 'Key press','Key release'})
+xlabel('Time in seconds')
+```
+![](https://cloudstorage.uni-oldenburg.de/s/NDqZSt8s7YkteSj/preview)
 
 ***
 For EEGlab users there is and xdf_import plugin. 
