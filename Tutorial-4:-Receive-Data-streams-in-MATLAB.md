@@ -78,4 +78,49 @@ while true
     fprintf('got %s at time %.5f\n',mrks{1},ts);
 end
 ```
-Execute this code to see the incoming data on the command line. Every time you press or release a key on your keyboard you should see a new line in the command line displaying the name of the key, whether it is pressed or released and the time of the keypress. You can stop the executing of the code with 'Control-C'.
+Execute this code to see the incoming data on the command line. Every time you press or release a key on your keyboard you should see a new line in the command line displaying the name of the key, whether it is pressed or released and the time of the keypress. You can stop the executing of the code with 'Control-C'.* 
+
+***
+Instead of using the LSL Keyboard App, you can try the same with the [LSL Mouse App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming mouse button presses and releases and mouse positions).
+
+* Start Mouse.exe; Press ‘Link’
+Resolving a Marker stream by 'type' (as in the examples above) is possible. However, when multiple Marker streams are available, this approach fails. 
+The 
+```
+while isempty(result)
+    result = lsl_resolve_byprop(lib,'type','Markers');
+ ```
+
+The statement will look for the first stream of the type Markers. But, this is not necessarily the stream you are looking for. Instead, you can resolve a stream by 'name'. For the MousePosition  stream this would be:
+
+```
+while isempty(result)
+    result = lsl_resolve_byprop(lib,'name','MousePosition'); 
+```
+Mark that in the example code below the while loop is also changed, to present the mouse positions on the command line correctly. 
+```
+% instantiate the library
+disp('Loading the library...');
+lib = lsl_loadlib();
+
+% resolve a stream...
+disp('Resolving a Markers stream...');
+result = {};
+while isempty(result)
+    result = lsl_resolve_byprop(lib,'name','MousePosition'); end
+
+% create a new inlet
+disp('Opening an inlet...');
+inlet = lsl_inlet(result{1});
+
+disp('Now receiving data...');
+while true
+    % get data from the inlet
+    [pos,ts] = inlet.pull_sample();
+    % and display it
+    fprintf('%.2f\t',vec);
+    fprintf('%.5f\n',ts);
+end
+```
+***
+Now we combine the two above examples so that you can perform data processing
