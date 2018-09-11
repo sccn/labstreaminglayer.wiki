@@ -85,6 +85,7 @@ Execute this code to see the incoming data on the command line. Every time you p
 Instead of using the LSL Keyboard App, you can try the same with the [LSL Mouse App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming mouse button presses and releases and mouse positions).
 
 * Start Mouse.exe; Press ‘Link’
+
 Resolving a Marker stream by 'type' (as in the examples above) is possible. However, when multiple Marker streams are available, this approach fails. 
 The 
 ```
