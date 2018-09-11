@@ -35,8 +35,7 @@ Now we conduct a little experiment in which we record button presses and microph
 
   1×2 cell array
 
-    {1×1 struct}    {1×1 struct}
-```
+    {1×1 struct}    {1×1 struct}```
 
     * Continuous signal of the audio stream (type 'audio')
     * Marker stream of the button presses (type 'marker')
