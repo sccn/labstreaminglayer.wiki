@@ -1,4 +1,4 @@
-In this tutorial you learn how to record from two streams simultaneously
+In this tutorial, you learn to record two streams simultaneously, one data stream (here Audio), and one marker stream (key presses)
 
 For this tutorial you need  
 * A Windows Computer with a microphone 
@@ -20,19 +20,22 @@ The LSL App can be downloaded from the ftp as .zip files.
 
 Now we conduct a little experiment in which we record button presses and microphone input
 * Start a new recording in the LabRecorder: Click 'Start'
-* Repeat the following steps for all letters on the middle row of the keyboard (from ‘a’ to ‘l’)
+* Repeat the following steps for all letters on the middle row of the keyboard (from ‘a’ to ‘l’, on a QWERTY keyboard)
    1.	Press down the key on the keyboard
    2.	Pronounce the letter 
-   3.	Release the key
+   3.	Release the key (make sure that you release the key once you are finished pronouncing this letter). 
+
 * Stop the recording
 * In MATLAB change to the directory of MATLAB Importer
-    * Load the xdf file you just recorded: data=load_xdf(‘C:\yourfilepath\’)
+    * Load the .xdf file you just recorded: data=load_xdf(‘C:\yourfilepath\’) (Or simply copy the path that is shown in the LabRecorder 'Storage Location')
     * The structure now contains two streams
     * Continuous signal of the audio stream (type 'audio')
     * Marker stream of the button presses (type 'marker')
     * Visualize the results (markers and audio)
 
 The load_xdf function provides several advanced options for time synchronization, support for breaks in the data, as well as other defects (see help load_xdf). 
+
+***
 
 ***
 For EEGlab users there is and xdf_import plugin. 
