@@ -18,13 +18,13 @@ Make sure that you have connected a microphone to your computer and that it is s
      * You should see a window like the following.
 > > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png)
 
-     * Click the "Link" button to link the app to the lab network. If successful, the button should turn into "Unlink". If a firewall complains, allow the app to connect to the network.
+* Click the "Link" button to link the app to the lab network. If successful, the button should turn into "Unlink". If a firewall complains, allow the app to connect to the network.
 
     * You should now have a stream on your lab network that has type "Audio" and its name is "AudioCaptureWin". Note that you cannot close the app while it is linked.
     
     * You just created your first LSL stream that captures the microphone of your PC. 
 
-* Start MATLAB (we use here Version 12) and change to the directory MATLAB viewer
+* Start MATLAB (we use here Version 12) and change to the directory the MATLAB viewer
     *	Run the vis_stream.m script: type ‘vis_stream’
     *	Select the AudioCaptureWin stream, press ‘OK’
     *	You now see two lines for the incoming microphone input.   The arrow keys allow you the change the figure’s Y -axis (i.e. amplitude, up arrow, down arrow) and the X-axis (i.e. time, left arrow right arrow)
@@ -40,7 +40,7 @@ Make sure that you have connected a microphone to your computer and that it is s
     *	Record data for some seconds while you are speaking into the microphone 
     *	Click "Stop" to end the recording. 
 
-* In MATLAB change to the directory of MATLAB Importer
+* In MATLAB change to the directory of the MATLAB Importer
     *	To load the xdf file type
 `data=load_xdf(‘C:\Recordings\CurrentStudy\exp18\untitled.xdf’)`
     * Familiarize yourself with the data structure. The structure holds all recorded LSL streams ( in this case only one)
