@@ -2,6 +2,21 @@ LSL also provides the possibility to easily read in data streams. [Here](https:/
 
 In this tutorial, you will learn how to receive a data stream and a marker stream in MATLAB,  and how to control data recording based on an event in the marker stream. 
 
+For this tutorial you need  
+* A Windows Computer with a microphone (For this tutorial you should reduce the sampling frequency of your audio interface. )
+* MATLAB 
+* The [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming the microphone input)
+* The [LSL Keyboard App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming key presses and releases)
+You could use the LabRecorder for saving all data streams for an offline analysis of the data. 
+
+The LSL App can be downloaded from the ftp as .zip files. 
+
+***
+* Start LabRecorder.exe
+* Start AudioCaptureWin.exe
+* Start Keyboard.exe
+
+***
  
 
 In MATLAB you 
