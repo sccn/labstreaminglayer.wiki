@@ -27,8 +27,17 @@ Now we conduct a little experiment in which we record button presses and microph
 
 * Stop the recording
 * In MATLAB change to the directory of MATLAB Importer
-    * Load the .xdf file you just recorded: data=load_xdf(‘C:\yourfilepath\’) (Or simply copy the path that is shown in the LabRecorder 'Storage Location')
-    * The structure now contains two streams
+    * Load the .xdf file you just recorded: 
+      `data=load_xdf(‘C:\yourfilepath\’) `
+
+    * You should see that the resulting cell array contains two entries
+```data =
+
+  1×2 cell array
+
+    {1×1 struct}    {1×1 struct}
+```
+
     * Continuous signal of the audio stream (type 'audio')
     * Marker stream of the button presses (type 'marker')
     * Visualize the results (markers and audio)
