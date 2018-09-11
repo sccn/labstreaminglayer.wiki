@@ -137,6 +137,7 @@ plot(data{2}.time_stamps, zeros(size(data{2}.time_stamps)),'o', 'LineWidth',2)
 ```
 
 ![](https://cloudstorage.uni-oldenburg.de/s/qmtP6MtLgJ3qa4x/preview)
+
 The audio data is shown in blue. You can nicely see the moments when a letter was pronounced. 
 The orange markers indicate key presses and releases (not differentiated here). The key was press before the utterance of the letter and released right after. 
 
