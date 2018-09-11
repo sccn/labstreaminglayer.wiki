@@ -56,40 +56,27 @@ For receiving a marker stream in MATLAB you:
 * Get data from the inlet
 
 ```
-%% instantiate the library
+% instantiate the library
 disp('Loading the library...');
 lib = lsl_loadlib();
- 
-% resolve a data stream...
-disp('Resolving an Marker stream...');
+
+% resolve a stream...
+disp('Resolving a Markers stream...');
 result = {};
 while isempty(result)
-    result = lsl_resolve_byprop(lib,'type','Markers'); 
-end
+    result = lsl_resolve_byprop(lib,'type','Markers'); end
 
 % create a new inlet
 disp('Opening an inlet...');
-data_inlet = lsl_inlet(result{1});
+inlet = lsl_inlet(result{1});
 
-% resolve a marker stream...
-disp('Resolving an marker stream...');
-result = {};
-while isempty(result)
-    result = lsl_resolve_byprop(lib,'type','Marker'); 
-end
-
-% create a new inlet
-disp('Opening an inlet...');
-marker_inlet = lsl_inlet(result{1});
-
- 
 disp('Now receiving data...');
 while true
     % get data from the inlet
-    [vec,ts] = inlet.pull_sample();
+    [mrks,ts] = inlet.pull_sample();
     % and display it
-    fprintf('%.2f\t',vec);
-    fprintf('%.5f\n',ts);
+    fprintf('got %s at time %.5f\n',mrks{1},ts);
 end
+
 ```
 Execute this code to see the incoming data on the command line. Every time you press or release a key on your keyboard you should see a new line in the command line displaying the name of the key, whether it is pressed or released and the time of the keypress. You can stop the executing of the code with 'Control-C'-
