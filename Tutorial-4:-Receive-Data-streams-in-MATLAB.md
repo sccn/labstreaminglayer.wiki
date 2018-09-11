@@ -118,7 +118,7 @@ while true
     % get data from the inlet
     [pos,ts] = inlet.pull_sample();
     % and display it
-    fprintf('%.2f\t',vec);
+    fprintf('%.2f\t',pos);
     fprintf('%.5f\n',ts);
 end
 ```
