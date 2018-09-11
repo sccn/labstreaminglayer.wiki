@@ -28,11 +28,11 @@ Now we conduct a little experiment in which we record button presses and microph
 * Stop the recording
 * In MATLAB change to the directory of MATLAB Importer
     * Load the .xdf file you just recorded: 
-      `data=load_xdf(‘C:\yourfilepath\’) `
+      `data=load_xdf(‘C:\yourfilepath\’)`
 
-The load_xdf function provides several advanced options for time synchronization, support for breaks in the data, as well as other defects (see help load_xdf), that are beyond this tutorial. 
+The load_xdf function provides several advanced options for time synchronization, support for breaks in the data, as well as other defects (see help load_xdf), that is beyond this tutorial. 
+* You should see that the resulting cell array contains two entries
 
-    * You should see that the resulting cell array contains two entries
 ```data =
    
 1×2 cell array
@@ -114,7 +114,7 @@ type  `data{2}.info` to see more details.
      last_timestamp: '438276.141606314'
        sample_count: '20'
 ```
-Check the first 6 entries of your marker stream by typing `data{2}.time_series(1:6)` you should see something like. 
+Check the first 6 entries of your marker stream by typing `data{2}.time_series(1:6)` you should see something like: 
 
 ```
 
@@ -124,12 +124,17 @@ Check the first 6 entries of your marker stream by typing `data{2}.time_series(1
 ```
 
 
-    * Marker stream of the button presses (type 'marker')
-    * Visualize the results (markers and audio)
 
 
 ***
+To visualize the results you can type: Note, the order of streams might be reversed in your case. 
 
+```
+figure;
+plot(data{1}.time_stamps,data{1}.time_series)
+hold all
+plot(data{2}.time_stamps,zeros(size(data{2}.time_stamps)),'o', 'LineWidth',2)
+```
 ***
 For EEGlab users there is and xdf_import plugin. 
 * Start EEG lab
