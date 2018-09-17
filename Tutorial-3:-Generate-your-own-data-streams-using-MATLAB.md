@@ -88,7 +88,37 @@ hold all
 plot(data{1}.time_stamps, zeros(size(data{1}.time_stamps)),'o', 'LineWidth',2)
 ```
 ![](https://cloudstorage.uni-oldenburg.de/s/nim68B52jdxMRKn/preview)
+***
+Check for the marker stream whether the time difference between two successive markers is as expected. The timing of this experiment will be rather poor as the pause.m function does not provide accurate timing (You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset).
 
-* Check for the marker stream whether the time difference between two successive markers is as expected. You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset. 
+* You expect that the time between the first and the second sound is 1 second, and increases by 100 msec for each sound:
+`expectedTiming=[1:0.1:2.3]`
 
-The timing of this experiment will be rather poor as the pause.m function does not provide accurate timing. 
+The actual time difference between two markers can be computed by computing the difference between two successive time stamps of the marker stream.
+
+`actualTiming=diff(data{1}.time_stamps)`
+
+```
+%% explore timing
+% the time between two markers should increase by 100 msec
+expectedTiming=[1:0.1:2.3] 
+% the actual timing might deviate from this
+actualTiming=diff(data{1}.time_stamps)
+figure
+subplot(211)
+scatter(expectedTiming,actualTiming, 'LineWidth',2)
+hold all
+plot(expectedTiming,expectedTiming, 'LineWidth',2)
+xlabel('Expected Timing [seconds]');
+ylabel('Measured Timing [seconds]');
+legend({'Time between two sounds', 'Optimal Timing'})
+title('Timing')
+
+subplot(212)
+plot(actualTiming-expectedTiming,'-o', 'LineWidth',2)
+title('Deviation from expected Timing')
+xlabel('Sound order');
+ylabel('Deviation from expected presentation [seconds]');
+
+```
+
