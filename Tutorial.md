@@ -1,4 +1,4 @@
-The tutorial page is currently in preparation. 
+Here you can find a number of tutorials to get you started with LSL. 
 
 * [Tutorial 1: Getting started with LSL (single stream)](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-1:-Getting-started-with-LSL-(single-stream))	
 * [Tutorial 2: Getting started with LSL (multiple streams)](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-2:-Getting-started-with-LSL-(multiple-streams))
