@@ -43,12 +43,43 @@ Now we generate a marker stream.
 Now we adapt the SendStringMarker script so that we have a small experiment. Send 15 tones (use the sound command) with an increasing ITI (start with 700 msec between the first and the second tone and increase by 100 msec)
 *	Send an individual marker (including the trial number) for each tone
 *	Use the ‘Input’ function to interrupt the script after it has been started. This allows you to start the LabRecorder after the stream was established and before the actual experiment is started
+```
+%%
+clear all; close all
+% instantiate the library
 
+disp('Loading library...');
+lib = lsl_loadlib();
+
+disp('Creating a new marker stream info...');
+info = lsl_streaminfo(lib,'MyMarkerStream','Markers',1,0,'cf_string','myuniquesourceid23443');
+
+disp('Opening an outlet...');
+outlet = lsl_outlet(info);
+%load sound
+load splat.mat
+% Wait for user input
+reply = input('Press key to start' ,'s');
+
+% send markers into the outlet
+disp('Now transmitting data...');
+markers = {'T1', 'T2', 'T3','T4', 'T5', 'T6','T7', 'T8', 'T9','T10', 'T11', 'T12','T13','T14', 'T15'};
+
+
+for k=1:numel(markers)
+    outlet.push_sample(markers(k));   % note that the string is wrapped into a cell-array
+    sound(y) % play sound
+    pause(1+.100*(k-1));    
+end
+
+display('End of Experiment. Please stop recording.')
+```
 
 
 *	‘Link’ the AudioCaptureWin stream again
 *	In the LabRecorder you should now see two streams
-*	Start the recording and continue the experiment script
+*       Select both streams
+*	Start the recording and continue the experiment script, by pressing enter
 *	Analyze the data in MATLAB as before (you might need to change to the ‘MATLAB Import‘ folder)
 *	Check for the marker stream whether the time difference between two successive markers is as expected. You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset. 
 
