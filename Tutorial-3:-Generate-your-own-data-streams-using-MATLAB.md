@@ -74,13 +74,20 @@ end
 
 display('End of Experiment. Please stop recording.')
 ```
-
-
-*	‘Link’ the AudioCaptureWin stream again
-*	In the LabRecorder you should now see two streams
-*       Select both streams
-*	Start the recording and continue the experiment script, by pressing enter
-*	Analyze the data in MATLAB as before (you might need to change to the ‘MATLAB Import‘ folder)
-*	Check for the marker stream whether the time difference between two successive markers is as expected. You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset. 
+* ‘Link’ the AudioCaptureWin stream again
+* In the LabRecorder you should now see two streams
+* Select both streams
+* Start the recording and continue the experiment script, by pressing enter
+* Analyze the data in MATLAB as before (you might need to change to the ‘MATLAB Import‘ folder)
+***
+Visualize data and marker stream. (The order of your streams might be different)
+```
+figure;
+plot(data{2}.time_stamps, data{2}.time_series)
+hold all
+plot(data{1}.time_stamps, zeros(size(data{1}.time_stamps)),'o', 'LineWidth',2)
+```
+![](https://cloudstorage.uni-oldenburg.de/s/nim68B52jdxMRKn/preview)
+* Check for the marker stream whether the time difference between two successive markers is as expected. You can also epoch your data using EEGlab to visualize the relationship between the marker and sound onset. 
 
 The timing of this experiment will be rather poor as the pause.m function does not provide accurate timing. 
