@@ -36,9 +36,9 @@ Make sure that you have connected a microphone to your computer and that it is s
 
 * Select the AudioCaptureWin stream by checking the check box next to it.
 * The entry in "Storage Location" shows you the file name (or file name template) where your recording will be stored. You can change this by clicking the browse button. 
-* If this string contains any occurrence of %n, it will be replaced by the value in the "Experiment Number“   field. When you start the recorder or load a configuration file, this field will be set automatically to  the lowest number for which no directory exists yet
-* If the string contains any occurrence of %b, it will be substituted by the selected string under   "Current experiment block". 
-* If the respective directory does not yet exist, it will be created automatically (except if you do not have the permissions to create it). If the file that you are trying to record to already exists, the existing file will be renamed (the string _oldX will be appended where X is the lowest number that is  not yet occupied by another existing file). This way, it is impossible to accidentally overwrite data.  
+* If this string contains any occurrence of %n, it will be replaced by the value in the "Experiment Number“ field. When you start the recorder or load a configuration file, this field will be set automatically to the lowest number for which no directory exists yet. [Here](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-5:-Use-the-config-file-to-structure-your-LSL-experiments) you can find more details on the config file. 
+* If the string contains any occurrence of %b, it will be substituted by the selected string under "Current experiment block". 
+* If the respective directory does not yet exist, it will be created automatically. If the file that you are trying to record to already exists, the existing file will be renamed (the string _oldX will be appended where X is the lowest number that is not yet occupied by another existing file). This way, it is impossible to accidentally overwrite data.  
 * Record data for some seconds while you are speaking into the microphone 
 * Click "Stop" to end the recording. 
 
