@@ -84,7 +84,7 @@ which will look like this:
 
 Visualize the data
  
-* To visualize the results im MATLAB, type:
+* To visualize the results in MATLAB, type:
 
 ```
 figure;
