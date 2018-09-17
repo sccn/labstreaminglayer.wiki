@@ -1,4 +1,4 @@
-In this tutorial you get to know the basic building blocks of LSL. You will open an LSL stream of the microphone of your computer, save it to a xdf file using the LabRecorder and load the resulting file data into MATLAB. 
+In this tutorial you get to know the basic building blocks of LSL. You will open an LSL stream of the microphone of your computer, save it to a an .xdf file using the LabRecorder and load the resulting file data into MATLAB. 
 
 For this tutorial you need  
 * A Windows Computer with a microphone 
