@@ -92,4 +92,4 @@ plot(data{1}.time_stamps, data{1}.time_series)
 ```
 ![](https://cloudstorage.uni-oldenburg.de/s/YzeX6JpsZfxWiaK/preview)
 ***
-You have done your first LSL recording. In [tutorial 2](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-2:-Getting-started-with-LSL-(multiple-streams)) you will learn to record from multiple streams.
+You have completed your first LSL recording. In [tutorial 2](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-2:-Getting-started-with-LSL-(multiple-streams)) you will learn to record from multiple streams.
