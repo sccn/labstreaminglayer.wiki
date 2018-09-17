@@ -83,9 +83,10 @@ which will look like this:
 
 Visualize the data
  
-* To visualize the results you can type:
+* To visualize the results im MATLAB, type:
 
 ```
 figure;
 plot(data{1}.time_stamps, data{1}.time_series)
 ```
+![](https://cloudstorage.uni-oldenburg.de/s/YzeX6JpsZfxWiaK/preview)
