@@ -81,5 +81,11 @@ which will look like this:
 
 ***
 
-* Visualize the data
+Visualize the data
  
+* To visualize the results you can type:
+
+```
+figure;
+plot(data{1}.time_stamps, data{1}.time_series)
+```
