@@ -122,3 +122,9 @@ ylabel('Deviation from expected presentation [seconds]');
 
 ```
 
+![](https://cloudstorage.uni-oldenburg.de/s/RrrnDGkwDWnTCa2/preview)
+The timing in this setup is not. The sounds are presented a bit later than expected (upper plot). Especially, the second sound is presented much later (almost 200 msec) than expected. For most applications, a constant delay (if known) can be compensated for. More relevant (e.g. for EEG recordings) is a jitter in the data. In this example, the sounds are delayed (excluding the first one), by about 17 msec and jitter between  5 msec to 25 msec. Whether this imprecision is acceptable depends on the specific application. Dedicated stimulus presentation software will achieve much better precision. 
+
+
+
+
