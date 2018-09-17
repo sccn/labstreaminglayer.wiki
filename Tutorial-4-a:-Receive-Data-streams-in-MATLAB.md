@@ -134,4 +134,4 @@ On the command line, you should now see the x and y coordinates of your mouse an
 ***
 
 
-In [Tutorial 4b](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-4:-Process-Data-streams-in-MATLAB)we combine the above examples to preform online data processing depending on some incoming marker event.
+In [Tutorial 4b](https://github.com/sccn/labstreaminglayer/wiki/Tutorial-4:-Process-Data-streams-in-MATLAB) we combine the above examples to preform online data processing depending on some incoming marker event.
