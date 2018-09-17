@@ -5,7 +5,7 @@ For this tutorial you need
 * MATLAB (for visualization and data import)
 * The [LSL MATLAB Viewer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for visualizing the stream)
 * The [LSL MATLAB Importer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for loading the data into MATLAB)
-* The [LSL LabRecorder version 1.13](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.13.zip) (for data acquisition )
+* The [LSL LabRecorder version 1.13](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.13.zip) (for data acquisition)
 * The  [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/AudioCaptureWin-1.10b.zip) (for streaming the microphone input)
 
 The LSL App can be downloaded from the ftp as .zip files. 
