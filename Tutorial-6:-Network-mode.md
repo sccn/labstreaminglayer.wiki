@@ -1,4 +1,4 @@
-LSL can record data from several data sources in a network. E.g. one laptop runs the stimulus presentation sending out a marker stream, a second computer runs the EEG acquisition software, sending out an EEG stream and a third computer is running the LabRecorder to store the data. 
+LSL can record data from several data sources in a network. E.g. one laptop runs the stimulus presentation, sending out a marker stream, a second computer runs the EEG acquisition software, sending out an EEG stream and a third computer is running the LabRecorder to store the data. 
 
 In this tutorial, you will learn to record several audio streams that originate from different computers. 
 
