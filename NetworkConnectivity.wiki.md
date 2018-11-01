@@ -31,7 +31,7 @@ If you still have connection problems your router might be configured to disable
 All network features used by LSL clients (such as the ports) can be customized using an appropriately-placed configuration file. You can find a better summary of the underlying operational principles of LSL at the BasicOperation page.
 
 ## Configuration File Locations
-There are three possible locations where such a config file will be found by the library (liblsl):
+There are four possible locations where such a config file will be found by the library (liblsl):
 
   * `/etc/lsl_api/lsl_api.cfg` (or `C:\etc\lsl_api\lsl_api.cfg` on Windows).
 > > This is a global directory that is visible to all applications from all users on a given computer. It could, for example, be mounted from a remote location to have consistent settings.
@@ -41,6 +41,9 @@ There are three possible locations where such a config file will be found by the
 
   * `lsl_api.cfg`
 > > This is a program-specific location: the file needs to be in the working directory of the program (for example right next to the binary). This allows to customize LSL behavior on a program-by-program basis.
+
+  * starting with liblsl 1.13: the file specified in the environment variable `LSLAPICFG`
+> > This is a shell-specific location. On Linux / OS X you can set the env variable either before the program invocation (`LSLAPICFG=/tmp/specialconf1.cfg ./LabRecorder`) or as an export (`export LSLAPICFG=/tmp/specialconf1.cfg`) to apply it to all programs started afterwards from this shell.
 
 For the above settings, the more local settings files have the higher precedence, so a program-specific file overrides a user-specific file, which overrides the global file.
 
