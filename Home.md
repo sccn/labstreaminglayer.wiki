@@ -4,7 +4,7 @@ The **lab streaming layer** (LSL) is a system for the unified collection of meas
 
 The **LSL distribution** consists of:
   * The core transport library (liblsl) and its language interfaces (C, C++, Python, Java, C#, MATLAB). The library is general-purpose and cross-platform (Win/Linux/MacOS, 32/64) and forms the heart of the project.
-  * A suite of tools built on top of the library, including a [[recording program|LabRecorder]], [[online viewers|ViewingStreamsInMatlab]], [[importers|ImportingRecordingsInMatlab]], and apps that make data from a range of [[acquisition hardware|SupportedDevices]] available on the lab network (for example audio, EEG, or motion capture).
+  * A suite of tools built on top of the library, including a [recording program](https://github.com/labstreaminglayer/App-LabRecorder), online viewers ([e.g. in Matlab](https://github.com/labstreaminglayer/App-MATLABViewer)), an accompanying [`xdf` file format and its importers](https://github.com/sccn/xdf), and apps that make data from a range of [[acquisition hardware|SupportedDevices]] available on the lab network (for example audio, EEG, or motion capture).
 
 There is an intro lecture/demo on LSL [here](http://www.youtube.com/watch?v=Y1at7yrcFW0) (part of an online course on EEG-based brain-computer interfaces).
 
