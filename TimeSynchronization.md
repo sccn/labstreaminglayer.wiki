@@ -3,7 +3,7 @@ Time synchronization in LSL can be handled either by the user of the API (i.e., 
 
 # Synchronization Information
 The built-in time synchronization in LSL relies on two pieces of data that are being collected alongside with the actual sample data:
-  1. A timestamp for each sample that is read from a local high-resolution clock of the computer. The resolution is better than a microsecond on practically all consumer PC hardware.
+  1. A timestamp for each sample that is read from a local high-resolution clock of the computer. The resolution is better than a microsecond on practically all consumer PC hardware. The method for obtaining the timestamp value can be found [here](https://github.com/sccn/liblsl/blob/master/src/lsl_freefuncs_c.cpp#L33-L42).
   1. Out-out-of-band clock synchronization information that is transmitted along with each data stream to the receiving computer and collected by those applications that are interested in synchronization features (a recording program, for instance). This clock synchronization information consists of measurements of the momentary offset between the two involved clocks that are made at periodic intervals (every few seconds).
 
 # Clock Offset Measurement
