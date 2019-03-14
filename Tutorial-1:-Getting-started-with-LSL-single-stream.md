@@ -8,7 +8,7 @@ For this tutorial you need
 * The [LSL LabRecorder version 1.13](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.13.zip) (for data acquisition)
 * The  [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/AudioCaptureWin-1.10b.zip) (for streaming the microphone input)
 
-The LSL App can be downloaded from the ftp as .zip files. 
+The LSL App can be downloaded from the ftp as .zip files. However, some of these files are updated. The code is available in the Apps folder (https://github.com/sccn/labstreaminglayer/tree/master/Apps).
 
 Make sure that you have connected a microphone to your computer and that it is selected as the "default recording device" (you should be able to set this in your Control Panel).
 
