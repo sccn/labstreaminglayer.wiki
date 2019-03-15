@@ -4,7 +4,7 @@ This is the series of steps to connect with the Muse.
 
 2. Pair your computer with your Muse headset and connect to your Muse using muse-io (replace Muse-XXXX with the name of your Muse device as it shows in the Bluetooth settings)
 
-`muse-io --device Muse-XXXX --lsl-eeg EEG `
+> `muse-io --device Muse-XXXX --lsl-eeg EEG `
 
 A successful connection should show like
 
