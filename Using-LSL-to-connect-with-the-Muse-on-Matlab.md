@@ -1,4 +1,4 @@
-This is the serries of steps to connect with the Muse.
+This is the series of steps to connect with the Muse.
 
 1. Download the Muse SDK from http://developer.choosemuse.com
 
@@ -8,36 +8,7 @@ This is the serries of steps to connect with the Muse.
 
 A successful connection should show like
 
-_Device to connect to: Muse-XXXX_
 
-_Connecting to paired device "Muse-8ACC":       2019-03-14 12:50:34.772 muse-io[47798:1470684] instantiateOnDevice for regular_
-_Connecting to paired device "Muse-8ACC": open!_
-_Connected.                                     _
-
-_================== Muse Status ==================_
-  _Muse Hardware:         18.0.0_
-  _Muse Firmware:         7.8.0_
-  _Muse Firmware type:    Consumer_
-  _Muse Bootloader:       7.2.5_
-  _Build No:              56_
-  _BT Mac Address:        0006666F8ACC_
-  _BT Firmware:           Ver 5.45 IAP 10_
-  _Serial:                1180-N2CR-8ACC_
-  _Preset:                14_
-  _Filters Enabled:       true_
-    _- Notch Frequency:   60Hz_
-  _Accelerometer Enabled: true_
-  _EEG Sample Frequency:  3520Hz_
-  _EEG Output Frequency:  220Hz_
-  _EEG Samples Bitwidth:  10_
-  _EEG Channel Count:     4_
-  _EEG Channel Layout:    TP9 FP1 FP2 TP10 _
-  _Downsampling:          16_
-  _Output Mode:           SEROUT_COMPRESS_
-_=================================================_
-
-_bits/second: 7817	receiving at: 220.18Hz 		dropped samples: 0_
-_Battery:  [==                  ]+  10%  voltage: 3.58mV_
 
 3. Now the stream should be visible on all your local network. To check this is the case, the easiest is to download the  [LSL LabRecorder version 1.12d](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.12d.zip) for data acquisition. This will show you which streams are available and save them in XDF format if you wish to.
 
