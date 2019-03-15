@@ -34,4 +34,4 @@ Alternative solution
 
 4. If you have problem (such as Error using supergui (line 122) supergui error: argument 'fig' must be numeric), it could be due to a newer Matlab version that BCILAB does not understand. If this is the case, then install the latest version of [EEGLAB](https://github.com/sccn/eeglab) go to the newly downloaded folder and type _eeglab_. Try again to run _vis_stream_ as in 3.
 
-
+![](screenshot/muse2lsl.png)
