@@ -9,6 +9,7 @@ This is the serries of steps to connect with the Muse.
 A successful connection should show like
 
 _Device to connect to: Muse-XXXX_
+
 _Connecting to paired device "Muse-8ACC":       2019-03-14 12:50:34.772 muse-io[47798:1470684] instantiateOnDevice for regular_
 _Connecting to paired device "Muse-8ACC": open!_
 _Connected.                                     _
