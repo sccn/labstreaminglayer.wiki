@@ -8,7 +8,7 @@ This is the series of steps to connect with the Muse.
 
 A successful connection should show like
 
-
+![](screenshots/muse1lsl.png)
 
 3. Now the stream should be visible on all your local network. To check this is the case, the easiest is to download the  [LSL LabRecorder version 1.12d](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.12d.zip) for data acquisition. This will show you which streams are available and save them in XDF format if you wish to.
 
