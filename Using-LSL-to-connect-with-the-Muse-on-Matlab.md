@@ -6,9 +6,9 @@ This is the series of steps to connect with the Muse.
 
 > `muse-io --device Muse-XXXX --lsl-eeg EEG `
 
-A successful connection should show like
+> A successful connection should show like
 
-![](screenshots/muse1lsl.png)
+> ![](screenshots/muse1lsl.png)
 
 3. Now the stream should be visible on your local network. To check this is the case, the easiest is to download the  [LSL LabRecorder version 1.12d](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.12d.zip) for data acquisition. This will show you which streams are available and save them in XDF format if you wish to.
 
@@ -20,7 +20,7 @@ A successful connection should show like
 
 6. Go to the folder above and execute _vis_stream_ from the Matlab command prompt
 
-Alternative solution
+**Alternative solution**
 
 1. and 2. are identical
 
@@ -28,7 +28,7 @@ Alternative solution
 
 4. Start matlab and go to the folder above and type
 
-`bcilab`
+> `bcilab`
 
 4. Go to the subfolder code/visualization of BCILAB and run _vis_stream_ (select all defaults and press OK)
 
