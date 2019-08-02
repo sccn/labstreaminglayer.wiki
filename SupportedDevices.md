@@ -15,14 +15,15 @@ The majority of EEG systems on the market are currently compatible with LSL. The
 The following systems are supported by programs included in the LSL distribution (untested systems marked with a (u)):
   * [ABM B-Alert X4/X10/X24 wireless](BAlert.wiki) (u)
   * [BioSemi Active II Mk1 and Mk2](Biosemi.wiki)
+  * [Blackrock Cerebus/NSP](https://github.com/labstreaminglayer/App-BlackrockTimestamps) (timestamps only)
   * [Brain Products ActiChamp series](ActiChamp.wiki)
   * [Brain Products BrainAmp series](BrainAmpSeries.wiki)
   * [BrainVision RDA client](BrainVisionRDA.wiki)
   * [Cognionics dry/wireless](Cogionics.wiki)
   * [EGI AmpServer](EGIAmpServer.wiki)
   * [Enobio dry/wireless](Enobio.wiki) (u)
-  * [g.Tec g.USBamp](GUSBAmp.wiki)
-  * g.Tec g.HIamp (u)
+  * [g.Tec g.USBamp](https://github.com/labstreaminglayer/App-g.Tec/tree/master/g.USBamp) (buggy at high sampling rates)
+  * [g.Tec g.NEEDaccess](https://github.com/labstreaminglayer/App-g.Tec/tree/master/g.NEEDaccess) (including g.USBamp, g.HIamp, g.Nautilus)
   * [MINDO dry/wireless](MINDO.wiki)
   * [Neuroscan Synamp II and Synamp Wireless](Neuroscan.wiki) (u)
 
@@ -48,6 +49,7 @@ Several eye tracking systems are currently supported by LSL and included in the 
   * SR Research Eyelink (very basic)
   * [Tobii Eye trackers](Tobii.wiki) (u)
   * Custom 2-camera eye trackers (with some hacking)
+  * [Pupil-Labs](https://github.com/labstreaminglayer/App-PupilLabs)
 
 # Supported Human Interface Hardware
 A wide range of Windows-compatible input hardware is supported by LSL and included with the distribution:
@@ -62,6 +64,7 @@ Several motion-capture systems are currently supported by LSL and included in th
   * [PhaseSpace](PhaseSpace.wiki)
   * [Microsoft Kinect](KinectMocap.wiki)
   * [NaturalPoint OptiTrack](OptiTrack.wiki) (some versions)
+  * [OpenVR](https://github.com/labstreaminglayer/App-OpenVR)
   * [Qualisys](https://github.com/qualisys/qualisys_lsl_app)
 
 # Supported Multimedia Hardware
