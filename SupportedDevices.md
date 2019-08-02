@@ -62,6 +62,7 @@ Several motion-capture systems are currently supported by LSL and included in th
   * [PhaseSpace](PhaseSpace.wiki)
   * [Microsoft Kinect](KinectMocap.wiki)
   * [NaturalPoint OptiTrack](OptiTrack.wiki) (some versions)
+  * [Qualisys](https://github.com/qualisys/qualisys_lsl_app)
 
 # Supported Multimedia Hardware
 Support for standard Windows-compatible multimedia hardware is included:
