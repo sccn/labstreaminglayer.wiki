@@ -61,6 +61,7 @@ To build many of the Apps, you may need Boost and/or Qt:
         - Choose the version that matches your compiler and target architecture (probably 64-bit). You can find the mapping between visual studio number and compiler version [here](https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B#Internal_version_numbering). 
     - Debian / Ubuntu Linux: install the `libboost-dev` package
     - OS X: install Boost via [Homebrew](https://brew.sh/)
+        - Use with `cmake .. -DLSLAPPS_LabRecorder=ON -DLSLAPPS_Examples=ON -DLSLAPPS_XDFBrowser=ON -DQt5_DIR=$(brew --prefix qt5)/lib/cmake/Qt5`
 * [Qt](http://qt.io) (+path set with `-DQt5_DIR=C:/path_to/Qt/<version>/<compiler_arch>/lib/cmake/Qt5/` or `set PATH=C:\Qt\<version>\<compiler_arch>;%PATH%`)
     - Windows: use the [installer](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
     - Debian / Ubuntu Linux: install the `qtbase5-dev` package
