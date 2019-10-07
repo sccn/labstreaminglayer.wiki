@@ -13,3 +13,16 @@ This was a 4-hour workshop with 3 presentations and a hands-on session run by Ch
 # EEEGLab Satellite at SFN 2018 in San Diego, USA -- Nov 8, 2018
 
 # Second International Workshop on LSL in Delmenhorst, Germany -- Sep 27-28, 2018
+
+This was a two-day hands-on workshop organized by Martin Bleicher's group at the university of Oldenburg.
+
+* LSL - Motivation and Overview (Christian Kothe)
+* Synchronizing EGI, Tobii and E-Prime (Tristan Stenner) 
+* Motion behavior and hearing aids – LSL and TASCAR in the Gesture Lab (Giso Grimm)
+* Good programming practices for overcomming real-time time streaming problems in LSL (David Medine)
+* Resolving common obstacles in using LSL (Matthew Grivich)
+* Invasive BCIs using LSL (clinical hardware, Python, Unity) (Chad Boulay)
+ LSL, mobile devices, and plug-and-play system calibration (Matthew Grivich)
+* SCALA - An android signal processing application (Sarah Blum)
+
+The [attendant's wish list](https://github.com/sccn/labstreaminglayer/issues/3) is tracked as an issue in this repository.
