@@ -3,12 +3,12 @@ In this tutorial you get to know the basic building blocks of LSL. You will open
 For this tutorial you need  
 * A Windows Computer with a microphone 
 * MATLAB (for visualization and data import)
-* The [LSL MATLAB Viewer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for visualizing the stream)
-* The [LSL MATLAB Importer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for loading the data into MATLAB)
-* The [LSL LabRecorder version 1.12d](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.12d.zip) (for data acquisition)
+* The [LSL MATLAB Viewer](https://github.com/labstreaminglayer/App-MATLABViewer) (for visualizing the stream)
+* The [XDF MATLAB Importer](https://github.com/xdf-modules/xdf-Matlab) (for loading the data into MATLAB)
+* The [LSL LabRecorder version](https://github.com/labstreaminglayer/App-LabRecorder/releases/latest) (for data acquisition)
 * The  [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/AudioCaptureWin-1.10b.zip) (for streaming the microphone input)
 
-The LSL App can be downloaded from the ftp as .zip files. However, some of these files are updated. The code is available in the Apps folder (https://github.com/sccn/labstreaminglayer/tree/master/Apps).
+**Note: It seems AudioCaptureWin runs at the wrong rate on modern Windows computers. Something may have changed with windows audio APIs. We are working on a multi-platform solution to this.**
 
 Make sure that you have connected a microphone to your computer and that it is selected as the "default recording device" (you should be able to set this in your Control Panel).
 
@@ -16,7 +16,7 @@ Make sure that you have connected a microphone to your computer and that it is s
 
 * Start AudioCaptureWin.exe
     
- > ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/audiocapturewin.png)
+ > ![https://github.com/labstreaminglayer/App-AudioCaptureWin/raw/master/audiocapturewin.png](https://github.com/labstreaminglayer/App-AudioCaptureWin/raw/master/audiocapturewin.png)
 
 * Click the "Link" button to link the app to the lab network. If successful, the button turns into "Unlink". If a firewall complains, allow the app to connect to the network.
 
@@ -30,9 +30,9 @@ Make sure that you have connected a microphone to your computer and that it is s
     *	You now see two lines for the incoming microphone input. The arrow keys allow you the change the figure’s Y -axis (i.e. amplitude, up arrow, down arrow) and the X-axis (i.e. time, left arrow right arrow)
 
 ***
-* Start LabRecorder.exe. The [LabRecorder](https://github.com/sccn/labstreaminglayer/wiki/LabRecorder.wiki) stores all data streams into a single .xdf file. 
+* Start LabRecorder.exe. The [LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder) stores all data streams into a single .xdf file. 
     *   Click update, you now should see your AudioCaptureWinStream
-> ![https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/labrecorder-default.png](https://raw.githubusercontent.com/wiki/sccn/labstreaminglayer/screenshots/labrecorder-default.png)
+> ![https://github.com/labstreaminglayer/App-LabRecorder/raw/master/doc/labrecorder-default.png](https://github.com/labstreaminglayer/App-LabRecorder/raw/master/doc/labrecorder-default.png)
 
 * Select the AudioCaptureWin stream by checking the check box next to it.
 * The entry in "Storage Location" shows you the file name (or file name template) where your recording will be stored. You can change this by clicking the browse button. 
