@@ -83,3 +83,4 @@ The following stimulus presentations systems are usable out of the box with LSL:
 # Miscellaneous Hardware
 The following miscellaneous hardware is supported:
   * [Generic serial port](SerialPort.wiki)
+  * [Soterix Medical MsN-33 Transcranial Electrical Stimulator](https://soterixmedical.com/research/hd/mxn-33)
