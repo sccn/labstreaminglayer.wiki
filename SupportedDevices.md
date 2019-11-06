@@ -72,6 +72,10 @@ Support for standard Windows-compatible multimedia hardware is included:
   * DirectShow-compatible video hardware
   * [PC-compatible sound cards](AudioCaptureWin.wiki)
 
+# Supported Stimulation Hardware
+The following stimulation devices (TMS, TDCS / TACS) have LSL support:
+  * [Soterix Medical MXN-33 Transcranial Electrical Stimulator](https://soterixmedical.com/research/hd/mxn-33)
+
 # Supported Stimulus Presentation Software
 The following stimulus presentations systems are usable out of the box with LSL:
   * [Neurobehavioral Systems Presentation](https://www.neurobs.com/)
@@ -83,4 +87,3 @@ The following stimulus presentations systems are usable out of the box with LSL:
 # Miscellaneous Hardware
 The following miscellaneous hardware is supported:
   * [Generic serial port](SerialPort.wiki)
-  * [Soterix Medical MsN-33 Transcranial Electrical Stimulator](https://soterixmedical.com/research/hd/mxn-33)
