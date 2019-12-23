@@ -1,19 +1,18 @@
 In this tutorial, you learn to record two streams simultaneously, one data stream (Audio), and one marker stream (key presses).
 
 For this tutorial you need: 
-* A Windows Computer with a microphone 
+* A Windows Computer with a microphone (Windows neded for LSL Keyboard App)
 * MATLAB (for visualization and data import)
 * The [LSL MATLAB Viewer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for visualizing the streams)
 * The [LSL MATLAB Importer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for loading the data into MATLAB)
-* The [LSL LabRecorder version 1.13](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.13.zip) (for data acquisition)
-* The [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming the microphone input)
+* The [LSL LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder/releases) (for data acquisition)
+* The [LSL AudioCapture App](https://github.com/labstreaminglayer/App-AudioCapture/releases) (for streaming the microphone input)
 * The [LSL Keyboard App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming key presses and releases)
 
-The LSL Apps can be downloaded from the ftp as .zip files. 
 
 ***
-* Start LabRecorder.exe
-* Start AudioCaptureWin.exe
+* Start LabRecorder binary (LabRecorder.exe)
+* Start AudioCapture binary (AudioCapture.exe)
 * Start Keyboard.exe
 
 ***
