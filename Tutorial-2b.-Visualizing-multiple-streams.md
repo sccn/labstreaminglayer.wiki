@@ -4,8 +4,8 @@ For this tutorial you need:
 * A Windows Computer with a microphone 
 * MATLAB (for visualization and data import)
 * The [LSL MATLAB Importer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for loading the data into MATLAB)
-* The [LSL LabRecorder version 1.13](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/LabRecorder-1.13.zip) (for data acquisition)
-* The [LSL AudioCaptureWin App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming the microphone input)
+* The [LSL LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder/releases) (for data acquisition)
+* The [LSL AudioCapture App](https://github.com/labstreaminglayer/App-AudioCapture/releases) (for streaming the microphone input)
 * The [LSL Keyboard App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming key presses and releases)
 * The [LSL Mouse App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming key presses and releases)
 * The [SendData.exe](ftp://sccn.ucsd.edu/pub/software/LSL/Mobi_Utils/mobi_utils_1_1_10/mobi_utils_1_1_10/SendData.exe)
