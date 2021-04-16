@@ -1,4 +1,8 @@
+This document is no longer maintained. Please refer to the documentation at https://labstreaminglayer.readthedocs.io/
+
 # General
+
+Lab Streaming Layer is currently not something that one "installs". It's a library (liblsl) and an ecosystem of applications (e.g., AudioCapture, LabRecorder).
 
 This manual describes the process of building liblsl from source for Windows, Mac OS X, and Linux.
 Since liblsl is cross-platform (it is written in standard C++ and uses some boost libraries),
