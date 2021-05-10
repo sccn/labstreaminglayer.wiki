@@ -2,9 +2,9 @@ In this tutorial, you learn to record two streams simultaneously, one data strea
 
 For this tutorial you need: 
 * A Windows Computer with a microphone (Windows neded for LSL Keyboard App)
-* MATLAB (for visualization and data import)
-* The [LSL MATLAB Viewer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for visualizing the streams)
-* The [LSL MATLAB Importer](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for loading the data into MATLAB)
+* MATLAB (for data import and optionally visualization)
+* An [LSL Stream Viewer](https://labstreaminglayer.readthedocs.io/info/viewers.html)
+* The [XDF MATLAB Importer](https://github.com/xdf-modules/xdf-Matlab) (for loading the data into MATLAB)
 * The [LSL LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder/releases) (for data acquisition)
 * The [LSL AudioCapture App](https://github.com/labstreaminglayer/App-AudioCapture/releases) (for streaming the microphone input)
 * The [LSL Keyboard App](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) (for streaming key presses and releases)
